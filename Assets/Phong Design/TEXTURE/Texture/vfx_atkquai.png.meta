@@ -1,0 +1,1495 @@
+fileFormatVersion: 2
+guid: c5821c3537a46bc45930c7a8704c9e34
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4089687987951592789
+    second: vfx_atkquai_0
+  - first:
+      213: 5050328114727657252
+    second: vfx_atkquai_1
+  - first:
+      213: -4503255732256869513
+    second: vfx_atkquai_2
+  - first:
+      213: 5591832464723611444
+    second: vfx_atkquai_3
+  - first:
+      213: -1159873250542039515
+    second: vfx_atkquai_4
+  - first:
+      213: 1143433820602420134
+    second: vfx_atkquai_5
+  - first:
+      213: 7408325367440647333
+    second: vfx_atkquai_6
+  - first:
+      213: 7305199907276473786
+    second: vfx_atkquai_7
+  - first:
+      213: 6202422902750749764
+    second: vfx_atkquai_8
+  - first:
+      213: -853071015177338924
+    second: vfx_atkquai_9
+  - first:
+      213: -8344706642487484035
+    second: vfx_atkquai_10
+  - first:
+      213: -4113060323849650004
+    second: vfx_atkquai_11
+  - first:
+      213: 5729111333714575442
+    second: vfx_atkquai_12
+  - first:
+      213: 104181079645196583
+    second: vfx_atkquai_13
+  - first:
+      213: 8694607799146572288
+    second: vfx_atkquai_14
+  - first:
+      213: -8927123959560039525
+    second: vfx_atkquai_15
+  - first:
+      213: -8457925068784592586
+    second: vfx_atkquai_16
+  - first:
+      213: -4897656087462487602
+    second: vfx_atkquai_17
+  - first:
+      213: 1920056248991569037
+    second: vfx_atkquai_18
+  - first:
+      213: 7235823851658302028
+    second: vfx_atkquai_19
+  - first:
+      213: 6310838180321616515
+    second: vfx_atkquai_20
+  - first:
+      213: 5148219918572412502
+    second: vfx_atkquai_21
+  - first:
+      213: -3050129116986293916
+    second: vfx_atkquai_22
+  - first:
+      213: -148997920981689615
+    second: vfx_atkquai_23
+  - first:
+      213: 7572016177243737686
+    second: vfx_atkquai_24
+  - first:
+      213: 6364637156664648164
+    second: vfx_atkquai_25
+  - first:
+      213: -1121986154899342752
+    second: vfx_atkquai_26
+  - first:
+      213: 6795909735555359785
+    second: vfx_atkquai_27
+  - first:
+      213: 2167708588849299696
+    second: vfx_atkquai_28
+  - first:
+      213: 6539952560789716905
+    second: vfx_atkquai_29
+  - first:
+      213: -8438386030368786268
+    second: vfx_atkquai_30
+  - first:
+      213: 6662338676859998729
+    second: vfx_atkquai_31
+  - first:
+      213: 253378674402682841
+    second: vfx_atkquai_32
+  - first:
+      213: -201087849960070754
+    second: vfx_atkquai_33
+  - first:
+      213: 1695100700246077163
+    second: vfx_atkquai_34
+  - first:
+      213: -1546848189258998220
+    second: vfx_atkquai_35
+  - first:
+      213: -2358482640609628821
+    second: vfx_atkquai_36
+  - first:
+      213: -67366552988514380
+    second: vfx_atkquai_37
+  - first:
+      213: 3858510905268448570
+    second: vfx_atkquai_38
+  - first:
+      213: -7433698946443717065
+    second: vfx_atkquai_39
+  - first:
+      213: -878297616012771956
+    second: vfx_atkquai_40
+  - first:
+      213: 4532709227685869697
+    second: vfx_atkquai_41
+  - first:
+      213: 4401284178501158956
+    second: vfx_atkquai_42
+  - first:
+      213: 7712336982764292220
+    second: vfx_atkquai_43
+  - first:
+      213: 3049975485036766151
+    second: vfx_atkquai_44
+  - first:
+      213: 4548073069181263636
+    second: vfx_atkquai_45
+  - first:
+      213: 3570615773864770847
+    second: vfx_atkquai_46
+  - first:
+      213: -7141024619350299428
+    second: vfx_atkquai_47
+  - first:
+      213: -784125194162836969
+    second: vfx_atkquai_48
+  - first:
+      213: 3098698213045373489
+    second: vfx_atkquai_49
+  - first:
+      213: 8974704269777274710
+    second: vfx_atkquai_50
+  - first:
+      213: -4905473969227193594
+    second: vfx_atkquai_51
+  - first:
+      213: -1276385483821180251
+    second: vfx_atkquai_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vfx_atkquai_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 864
+        width: 57
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55569049e8d71c830800000000000000
+      internalID: 4089687987951592789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_1
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 599
+        width: 144
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f928d99ae561640800000000000000
+      internalID: 5050328114727657252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_2
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 863
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773761255c83181c0800000000000000
+      internalID: -4503255732256869513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_3
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 832
+        width: 247
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f0957fffd2a9d40800000000000000
+      internalID: 5591832464723611444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_4
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 912
+        width: 48
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ec6f48c6d47efe0800000000000000
+      internalID: -1159873250542039515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_5
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 925
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abcc2d600b4edf00800000000000000
+      internalID: 1143433820602420134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_6
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 599
+        width: 595
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4a0d2bba8afc660800000000000000
+      internalID: 7408325367440647333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_7
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 913
+        width: 47
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab54e6e6c98416560800000000000000
+      internalID: 7305199907276473786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_8
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 882
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444a439a4ce631650800000000000000
+      internalID: 6202422902750749764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_9
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 817
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df3c247e684924f0800000000000000
+      internalID: -853071015177338924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_10
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 834
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d71e0b35585a13c80800000000000000
+      internalID: -8344706642487484035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_11
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 834
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca040396d697be6c0800000000000000
+      internalID: -4113060323849650004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_12
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 806
+        width: 36
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250c8b46764e18f40800000000000000
+      internalID: 5729111333714575442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_13
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 824
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7219194d320227100800000000000000
+      internalID: 104181079645196583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_14
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 807
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ae8713ab379a870800000000000000
+      internalID: 8694607799146572288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_15
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 824
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b939b848e0c7c1480800000000000000
+      internalID: -8927123959560039525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_16
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 819
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639193246f96f9a80800000000000000
+      internalID: -8457925068784592586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_17
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 807
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9d4c2ccb7080cb0800000000000000
+      internalID: -4897656087462487602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_18
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 778
+        width: 96
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8459ed4cf865aa10800000000000000
+      internalID: 1920056248991569037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_19
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 783
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42546fb47fca6460800000000000000
+      internalID: 7235823851658302028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_20
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 807
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382ea0583e9949750800000000000000
+      internalID: 6310838180321616515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_21
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 797
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e59105db6227740800000000000000
+      internalID: 5148219918572412502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_22
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 790
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461c4f67ab3cba5d0800000000000000
+      internalID: -3050129116986293916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_23
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 807
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa5d972e27aeedf0800000000000000
+      internalID: -148997920981689615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_24
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 797
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ecf1e4894351960800000000000000
+      internalID: 7572016177243737686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_25
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 672
+        width: 67
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1af3fc5cbb35850800000000000000
+      internalID: 6364637156664648164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_26
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 764
+        width: 17
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a71526987ed60f0800000000000000
+      internalID: -1121986154899342752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_27
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 772
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9246561f5ebef4e50800000000000000
+      internalID: 6795909735555359785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_28
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 777
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f00deef97f351e10800000000000000
+      internalID: 2167708588849299696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_29
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 765
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aff6c1343492ca50800000000000000
+      internalID: 6539952560789716905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_30
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 748
+        width: 67
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8ff362d94d4ea80800000000000000
+      internalID: -8438386030368786268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_31
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 776
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902169f5ab1657c50800000000000000
+      internalID: 6662338676859998729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_32
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 781
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d76e69df8e248300800000000000000
+      internalID: 253378674402682841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_33
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 777
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e91ab767aa7953df0800000000000000
+      internalID: -201087849960070754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_34
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 769
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beeeea81b15368710800000000000000
+      internalID: 1695100700246077163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_35
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 766
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ed2c574cd788ae0800000000000000
+      internalID: -1546848189258998220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_36
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 771
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6da98db88cf44fd0800000000000000
+      internalID: -2358482640609628821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_37
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 766
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7806b1a7aa01ff0800000000000000
+      internalID: -67366552988514380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_38
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 771
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d2f7e993f2c8530800000000000000
+      internalID: 3858510905268448570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_39
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 746
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736d602913236d890800000000000000
+      internalID: -7433698946443717065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_40
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 761
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d7c7eb8f8afc3f0800000000000000
+      internalID: -878297616012771956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_41
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 745
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188f95af60b67ee30800000000000000
+      internalID: 4532709227685869697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_42
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 724
+        width: 45
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28cb1f24a0841d30800000000000000
+      internalID: 4401284178501158956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_43
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 754
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7806c5cf99b70b60800000000000000
+      internalID: 7712336982764292220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_44
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 761
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3244f4b80b35a20800000000000000
+      internalID: 3049975485036766151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_45
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 754
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fd1151c500e1f30800000000000000
+      internalID: 4548073069181263636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_46
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 738
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1dbd9ed0206d8130800000000000000
+      internalID: 3570615773864770847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_47
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 707
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc6e4781fbf5ec90800000000000000
+      internalID: -7141024619350299428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_48
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 738
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a6d765a4a3e15f0800000000000000
+      internalID: -784125194162836969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_49
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 86
+        width: 508
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a05be6b99c00b20800000000000000
+      internalID: 3098698213045373489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_50
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 145
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657814cbbfd8c8c70800000000000000
+      internalID: 8974704269777274710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_51
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 141
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603a9415a614cebb0800000000000000
+      internalID: -4905473969227193594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_atkquai_52
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 129
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa9f504a2e594ee0800000000000000
+      internalID: -1276385483821180251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      vfx_atkquai_0: 4089687987951592789
+      vfx_atkquai_1: 5050328114727657252
+      vfx_atkquai_10: -8344706642487484035
+      vfx_atkquai_11: -4113060323849650004
+      vfx_atkquai_12: 5729111333714575442
+      vfx_atkquai_13: 104181079645196583
+      vfx_atkquai_14: 8694607799146572288
+      vfx_atkquai_15: -8927123959560039525
+      vfx_atkquai_16: -8457925068784592586
+      vfx_atkquai_17: -4897656087462487602
+      vfx_atkquai_18: 1920056248991569037
+      vfx_atkquai_19: 7235823851658302028
+      vfx_atkquai_2: -4503255732256869513
+      vfx_atkquai_20: 6310838180321616515
+      vfx_atkquai_21: 5148219918572412502
+      vfx_atkquai_22: -3050129116986293916
+      vfx_atkquai_23: -148997920981689615
+      vfx_atkquai_24: 7572016177243737686
+      vfx_atkquai_25: 6364637156664648164
+      vfx_atkquai_26: -1121986154899342752
+      vfx_atkquai_27: 6795909735555359785
+      vfx_atkquai_28: 2167708588849299696
+      vfx_atkquai_29: 6539952560789716905
+      vfx_atkquai_3: 5591832464723611444
+      vfx_atkquai_30: -8438386030368786268
+      vfx_atkquai_31: 6662338676859998729
+      vfx_atkquai_32: 253378674402682841
+      vfx_atkquai_33: -201087849960070754
+      vfx_atkquai_34: 1695100700246077163
+      vfx_atkquai_35: -1546848189258998220
+      vfx_atkquai_36: -2358482640609628821
+      vfx_atkquai_37: -67366552988514380
+      vfx_atkquai_38: 3858510905268448570
+      vfx_atkquai_39: -7433698946443717065
+      vfx_atkquai_4: -1159873250542039515
+      vfx_atkquai_40: -878297616012771956
+      vfx_atkquai_41: 4532709227685869697
+      vfx_atkquai_42: 4401284178501158956
+      vfx_atkquai_43: 7712336982764292220
+      vfx_atkquai_44: 3049975485036766151
+      vfx_atkquai_45: 4548073069181263636
+      vfx_atkquai_46: 3570615773864770847
+      vfx_atkquai_47: -7141024619350299428
+      vfx_atkquai_48: -784125194162836969
+      vfx_atkquai_49: 3098698213045373489
+      vfx_atkquai_5: 1143433820602420134
+      vfx_atkquai_50: 8974704269777274710
+      vfx_atkquai_51: -4905473969227193594
+      vfx_atkquai_52: -1276385483821180251
+      vfx_atkquai_6: 7408325367440647333
+      vfx_atkquai_7: 7305199907276473786
+      vfx_atkquai_8: 6202422902750749764
+      vfx_atkquai_9: -853071015177338924
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
