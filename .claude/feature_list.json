@@ -1,6 +1,6 @@
 {
   "project": "Sample_2D — Menu UI 4 tab (Unity 6000.5)",
-  "updated": "2026-11-15",
+  "updated": "2026-12-16",
   "features": [
     {
       "id": "menu-core",
@@ -56,9 +56,44 @@
     {
       "id": "enemy-ai-bt",
       "name": "Enemy AI bằng Behavior Designer Pro: idle, patrol (±4), chase (trước mặt & < 3), attack (trước mặt & < 1)",
-      "files": ["Scripts/AI/Facing2D.cs", "Scripts/AI/IsTargetInFront2D.cs", "Scripts/AI/Patrol2D.cs", "Scripts/AI/Chase2D.cs", "Scripts/Editor/EnemyTreeBuilder.cs"],
+      "files": ["Scripts/AI/Facing2D.cs", "Scripts/AI/IsTargetInFront2D.cs", "Scripts/AI/Patrol2D.cs", "Scripts/AI/Chase2D.cs", "Scripts/AI/PlayAttack2D.cs", "Scripts/AI/IsHurt2D.cs", "Scripts/AI/TakeDamage2D.cs", "Scripts/Editor/EnemyTreeBuilder.cs", "Scripts/Editor/EnemyAnimatorBuilder.cs"],
       "status": "in-progress",
-      "remaining": ["Chạy Tools > Enemy AI > Build Behavior Tree trên enemy và kiểm tra cây trong BD Editor (builder dùng API không có tài liệu)", "Kiểm tra Play mode", "Attack mới chỉ chạy animation, chưa gây sát thương"]
+      "remaining": ["Kiểm tra Play mode: frame trúng đòn và tầm đánh của Attack 2, dấu đỏ trong sprite atk2"]
+    },
+    {
+      "id": "small-enemy",
+      "name": "SmallEnemy: cây hành vi giống Enemy, anim move, attack, attack 2, death",
+      "files": ["Scripts/Editor/SmallEnemyBuilder.cs", "Scripts/Editor/EnemyTreeBuilder.cs"],
+      "status": "in-progress",
+      "remaining": ["Hình idle riêng", "Anim hurt", "User xác nhận trong Play mode"]
+    },
+    {
+      "id": "sound",
+      "name": "Âm thanh hiệu ứng Player, Enemy, SmallEnemy theo công tắc và âm lượng trong Settings",
+      "files": ["Scripts/GameAudio.cs", "Scripts/EnemyAnimation.cs", "Scripts/EnemyHealth.cs", "Scripts/Player.cs"],
+      "status": "in-progress",
+      "remaining": ["User nghe và xác nhận", "Âm thanh UI, nhạc nền, môi trường và các sự kiện chưa có file"]
+    },
+    {
+      "id": "enemy-attack-3",
+      "name": "Attack 3 của Enemy lớn: bắn đạn cầu vồng",
+      "files": ["Scripts/EnemyShooter.cs", "Scripts/EnemyProjectile.cs", "Scripts/AI/ShootAttack2D.cs", "Scripts/AI/TargetInShootRange2D.cs"],
+      "status": "in-progress",
+      "remaining": ["User thử trong Play mode", "Sprite, hình đạn thật", "File âm thanh Enemy_Attack_3, Enemy_Projectile_Hit"]
+    },
+    {
+      "id": "item-reveal-fx",
+      "name": "Hiệu ứng mở khóa trên popup nhặt vật phẩm (bản thử)",
+      "files": ["Scripts/UI/ItemRevealFX.cs", "Scripts/UI/BackdropBlur.cs", "Scripts/UI/ItemPickupPopup.cs"],
+      "status": "in-progress",
+      "remaining": ["User xem và chốt", "Âm thanh"]
+    },
+    {
+      "id": "npc-dialogue",
+      "name": "Thoại NPC: dấu A trên đầu, khung riêng từng nhân vật, chữ chạy từng ký tự",
+      "files": ["Scripts/NpcTalk.cs", "Scripts/UI/DialogueUI.cs", "Scripts/Player.cs"],
+      "status": "in-progress",
+      "remaining": ["User thử trong Play mode", "Hình NPC trong màn chơi", "Font đúng từ bên thiết kế", "Lời thoại Thợ chế vũ khí"]
     },
     {
       "id": "menu-toggle-when-ui-disabled",

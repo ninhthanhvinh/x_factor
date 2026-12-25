@@ -35,7 +35,8 @@ public class Patrol2D : Action
     public override TaskStatus OnUpdate()
     {
         float dx = m_TargetX - transform.position.x;
-        if (Mathf.Abs(dx) <= m_ArriveDistance.Value)
+        // Tới điểm đến, hoặc phía trước là mép vực: dừng và lần sau đi về phía ngược lại.
+        if (Mathf.Abs(dx) <= m_ArriveDistance.Value || !Facing2D.GroundAhead(transform, Mathf.Sign(dx)))
         {
             Facing2D.MoveX(transform, m_Rigidbody, 0f, 0f);
             m_Dir = -m_Dir;

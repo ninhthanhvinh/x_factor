@@ -46,6 +46,7 @@ GameObject:
   - component: {fileID: 5820854605173135688}
   - component: {fileID: 6545525213668647386}
   - component: {fileID: 7142674515613279570}
+  - component: {fileID: 6795928819798569161}
   m_Layer: 0
   m_Name: player
   m_TagString: Untagged
@@ -121,6 +122,9 @@ MonoBehaviour:
   comboLungeDuration: 0.15
   attackHitboxOffset: {x: 2.1, y: 1.6}
   attackHitboxSize: {x: 4, y: 2.6}
+  maxHits: 4
+  respawnFadeDuration: 0.5
+  hurtDuration: 0.33333334
 --- !u!114 &7744833510840110128
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -297,6 +301,43 @@ CapsuleCollider2D:
   m_Offset: {x: -0.05434227, y: 1.6261631}
   m_Size: {x: 0.721714, y: 3.2643692}
   m_Direction: 0
+--- !u!114 &6795928819798569161
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 468484990891822012}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5783dbbad6a59184fa58aa75d79bcc02, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FunkyCode.LightCollider2D
+  shadowType: 0
+  shadowLayer: 0
+  shadowDistance: 1
+  shadowDistanceMin: 0.5
+  shadowDistanceMax: 2.5
+  shadowTranslucency: 0.3
+  maskType: 1
+  maskLit: 4
+  maskPivot: 0
+  maskLayer: 0
+  maskLitCustom: 0.35
+  bumpMapMode:
+    type: 0
+    textureType: 0
+    texture: {fileID: 0}
+    sprite: {fileID: 0}
+    invertX: 0
+    invertY: 0
+    depth: 1
+    spriteRenderer: {fileID: 5820854605173135688}
+  mainShape:
+    shadowType: 0
+    maskType: 1
+    maskPivot: 0
+    transform: {fileID: 4020254502015485072}
 --- !u!1001 &1977682475549555683
 PrefabInstance:
   m_ObjectHideFlags: 0

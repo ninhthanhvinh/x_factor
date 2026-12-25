@@ -5,6 +5,7 @@ using UnityEngine.InputSystem;
 public class Player : MonoBehaviour
 {
     private Animator animator;
+    private AudioSource audioSource;
     private string currentAnimaton;
 
     private const string IDLE = "Player_Idle";
@@ -13,8 +14,8 @@ public class Player : MonoBehaviour
     private const string ATTACK = "Player_Attack";
     private const string ATTACK_2 = "Player_Attack_2";
     private const string ATTACK_3 = "Player_Attack_3";
-    private const string DAMAGED = "damaged";
-    private const string DEATH = "death";
+    private const string HURT = "Player_Hurt";
+    private const string DEATH = "Player_Death";
     private const string JUMP = "Player_Jump";
     private const string FALL = "Player_Fall";
     private const string LAND = "Player_Land";
@@ -39,6 +40,7 @@ public class Player : MonoBehaviour
     private void Awake()
     {
         animator = GetComponent<Animator>();
+        audioSource = gameObject.AddComponent<AudioSource>();
         inputActions = new InputSystem_Actions();
         attack2Action = inputActions.FindAction("Player/Attack2", true);
         attack3Action = inputActions.FindAction("Player/Attack3", true);
@@ -107,12 +109,13 @@ public class Player : MonoBehaviour
     private TabMenuUI menu;
     private SettingsUI settings;
     private ItemPickupPopup pickupPopup;
+    private DialogueUI dialogue;
 
     private void OnEnable()
     {
         inputActions.Enable();
 
-        // Khóa điều khiển nhân vật khi menu, Settings hoặc popup nhặt item đang mở.
+        // Khóa điều khiển nhân vật khi menu, Settings, popup nhặt item hoặc thoại NPC đang mở.
         menu = FindAnyObjectByType<TabMenuUI>(FindObjectsInactive.Include);
         if (menu != null)
             menu.OpenChanged += RefreshInputLock;
@@ -122,6 +125,9 @@ public class Player : MonoBehaviour
         pickupPopup = FindAnyObjectByType<ItemPickupPopup>(FindObjectsInactive.Include);
         if (pickupPopup != null)
             pickupPopup.OpenChanged += RefreshInputLock;
+        dialogue = FindAnyObjectByType<DialogueUI>(FindObjectsInactive.Include);
+        if (dialogue != null)
+            dialogue.OpenChanged += RefreshInputLock;
         RefreshInputLock(false);
     }
 
@@ -133,16 +139,28 @@ public class Player : MonoBehaviour
             settings.OpenChanged -= RefreshInputLock;
         if (pickupPopup != null)
             pickupPopup.OpenChanged -= RefreshInputLock;
+        if (dialogue != null)
+            dialogue.OpenChanged -= RefreshInputLock;
         SetInputLocked(false);
         inputActions.Disable();
     }
 
-    // Bỏ qua tham số của event: đọc lại cả ba màn, vì mở Settings sẽ đóng menu Tab (và ngược lại).
+    // Bỏ qua tham số của event: đọc lại tất cả các màn, vì mở Settings sẽ đóng menu Tab (và ngược lại).
     private void RefreshInputLock(bool _)
     {
-        SetInputLocked((menu != null && menu.IsOpen) || (settings != null && settings.IsOpen)
-            || (pickupPopup != null && pickupPopup.IsOpen));
+        SetInputLocked(IsMenuOpen || (dialogue != null && dialogue.IsOpen));
     }
+
+    // Menu Tab, Settings hoặc popup nhặt item đang mở (không tính thoại NPC).
+    public bool IsMenuOpen => (menu != null && menu.IsOpen) || (settings != null && settings.IsOpen)
+        || (pickupPopup != null && pickupPopup.IsOpen);
+
+    // Chỉ nói chuyện với NPC khi đang đứng trên đất và không làm động tác nào khác.
+    public bool CanTalk => !isDead && isGrounded && hurtTimer <= 0f && !isAttacking && !isDashing;
+
+    // Nút A của tay cầm vừa là nhảy vừa là nói chuyện: đứng cạnh NPC thì nhường cho thoại.
+    private bool IsTalkPress => dialogue != null && (dialogue.IsOpen
+        || (dialogue.HasTarget && inputActions.Player.Jump.activeControl?.device is Gamepad));
 
     // Tắt action map Player ở cả inputActions lẫn project-wide actions (Move đọc từ InputSystem.actions).
     // Map UI vẫn bật nên menu vẫn điều hướng được.
@@ -164,16 +182,19 @@ public class Player : MonoBehaviour
     }
     private void Update()
     {
+        if (isDead)
+            return;
+
         Vector2 moveDir = InputSystem.actions["Move"].ReadValue<Vector2>();
         xAxis = moveDir.x;
 
-        if (inputActions.Player.Jump.triggered)
+        if (inputActions.Player.Jump.triggered && !IsTalkPress)
         {
             isJumpPressed = true;
         }
 
         // Thời gian khóa = độ dài clip: Attack 9 frame @12fps, Attack_2 39 nhịp @24fps, Attack_3 55 nhịp @24fps.
-        if (!isAttacking)
+        if (!isAttacking && hurtTimer <= 0f)
         {
             if (inputActions.Player.Attack.triggered)
                 StartAttack(ATTACK, 0.75f);
@@ -253,6 +274,21 @@ public class Player : MonoBehaviour
     private void FixedUpdate()
     {
         applyGravity();
+        // Đang chết: đứng yên tại chỗ (vẫn rơi theo trọng lực), không đổi anim.
+        if (isDead)
+        {
+            rb.linearVelocityX = 0f;
+            return;
+        }
+        // Đang Hurt: đứng yên tại chỗ (vẫn rơi), bỏ nút nhảy/dash bấm trong lúc này, giữ anim Hurt tới hết.
+        if (hurtTimer > 0f)
+        {
+            hurtTimer -= Time.fixedDeltaTime;
+            rb.linearVelocityX = 0f;
+            isJumpPressed = false;
+            dashPressed = false;
+            return;
+        }
         bool wasGrounded = isGrounded;
         if (groundIgnoreTimer > 0f)
             groundIgnoreTimer -= Time.fixedDeltaTime;
@@ -424,7 +460,8 @@ public class Player : MonoBehaviour
         attackAnimation = animation;
         lungeTimer = lunge ? comboLungeDuration : 0f;
         //doAttack
-        StartCoroutine(renewAttack(duration));
+        GameAudio.Play(audioSource, animation);
+        attackRoutine = StartCoroutine(renewAttack(duration));
     }
 
     // Gọi từ Animation Event "AttackHit" ở frame chém của Player_Attack / _2 / _3.
@@ -439,6 +476,102 @@ public class Player : MonoBehaviour
             if (enemy != null && hitEnemies.Add(enemy))
                 enemy.TakeHit();
         }
+    }
+
+    [Header("Health")]
+    [Tooltip("Số đòn của enemy trúng thì chết.")]
+    [SerializeField] private int maxHits = 4;
+    [Tooltip("Tổng thời gian fade khi hồi sinh, giống RespawnTrigger.")]
+    [SerializeField] private float respawnFadeDuration = 0.5f;
+    [Tooltip("Thời gian khóa điều khiển và chạy anim Hurt mỗi lần trúng đòn. Player_Hurt: 2 sprite, mỗi sprite giữ 2 frame ở 12 fps.")]
+    [SerializeField] private float hurtDuration = 4f / 12f;
+    private float hurtTimer;
+    private Coroutine attackRoutine;
+    private int hits;
+    private bool isDead;
+    private Vector3 startPosition;
+
+    private void Start()
+    {
+        startPosition = transform.position;
+    }
+
+    // Gọi từ EnemyAttack.AttackHit khi đòn của enemy trúng.
+    public void TakeHit()
+    {
+        if (isDead)
+            return;
+        hits++;
+        var hud = FindAnyObjectByType<HUDUI>(FindObjectsInactive.Include);
+        if (hud != null)
+            hud.SetHealth(maxHits - hits, maxHits);
+        if (hits >= maxHits)
+            StartCoroutine(Die());
+        else
+            StartHurt();
+    }
+
+    // Trúng đòn: cắt ngang attack/dash/nhảy đang dở và chạy anim Hurt trong hurtDuration (FixedUpdate giữ đứng yên).
+    private void StartHurt()
+    {
+        audioSource.Stop(); // đòn đánh bị cắt ngang thì tiếng chém cũng dừng
+        if (attackRoutine != null)
+            StopCoroutine(attackRoutine);
+        attackRoutine = null;
+        isAttacking = false;
+        isDashing = false;
+        isJumping = false;
+        lungeTimer = 0f;
+        dashEndTimer = 0f;
+        landTimer = 0f;
+        hurtTimer = hurtDuration;
+        rb.linearVelocity = new Vector2(0f, Mathf.Min(rb.linearVelocityY, 0f));
+        ChangeAnimationState(HURT);
+    }
+
+    private IEnumerator Die()
+    {
+        audioSource.Stop();
+        isDead = true;
+        hurtTimer = 0f; // FixedUpdate không đếm hurtTimer khi chết; xóa để hồi sinh xong không bị khóa.
+        isAttacking = false;
+        isDashing = false;
+        isJumping = false;
+        lungeTimer = 0f;
+        rb.linearVelocity = Vector2.zero;
+        ChangeAnimationState(DEATH);
+
+        // Chờ anim chết diễn hết (theo độ dài clip Player_Death, nên đổi số frame không cần sửa ở đây).
+        // Animator.Play chỉ có hiệu lực ở lần cập nhật animator kế tiếp, nên chờ vào hẳn state Death trước (tối đa 0.5s).
+        float waitStart = Time.time;
+        while (!animator.GetCurrentAnimatorStateInfo(0).IsName(DEATH) && Time.time - waitStart < 0.5f)
+            yield return null;
+        while (animator.GetCurrentAnimatorStateInfo(0).IsName(DEATH)
+               && animator.GetCurrentAnimatorStateInfo(0).normalizedTime < 1f)
+            yield return null;
+        var fader = FindAnyObjectByType<ScreenFader>(FindObjectsInactive.Include);
+        if (fader == null)
+            Respawn();
+        else
+            fader.FadeOutIn(respawnFadeDuration, Respawn);
+    }
+
+    // Đưa về vị trí lúc bắt đầu game với đầy máu, cách dịch chuyển giống RespawnTrigger.
+    private void Respawn()
+    {
+        Vector3 delta = startPosition - transform.position;
+        rb.linearVelocity = Vector2.zero;
+        rb.position = startPosition;
+        transform.position = startPosition;
+        foreach (var cam in FindObjectsByType<Unity.Cinemachine.CinemachineCamera>(FindObjectsInactive.Exclude))
+            cam.OnTargetObjectWarped(transform, delta);
+
+        hits = 0;
+        var hud = FindAnyObjectByType<HUDUI>(FindObjectsInactive.Include);
+        if (hud != null)
+            hud.SetHealth(maxHits, maxHits);
+        isDead = false;
+        ChangeAnimationState(IDLE);
     }
 
     private void OnDrawGizmosSelected()
@@ -523,6 +656,7 @@ public class Player : MonoBehaviour
         isJumping = true;
         jumpHoldTimer = 0f;
         groundIgnoreTimer = jumpGroundIgnoreTime;
+        GameAudio.Play(audioSource, JUMP);
         // Bụi chạy mô phỏng theo không gian Local nên sẽ bay theo Player lên không: xóa ngay khi nhảy.
         runDust.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
     }
@@ -546,6 +680,7 @@ public class Player : MonoBehaviour
         }
 
         rb.gravityScale = 0f;
+        GameAudio.Play(audioSource, DASH);
         ChangeAnimationState(DASH);
     }
 

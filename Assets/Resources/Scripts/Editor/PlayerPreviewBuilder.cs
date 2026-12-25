@@ -5,7 +5,7 @@ using UnityEngine;
 using UnityEngine.Rendering.Universal;
 using UnityEngine.UI;
 
-// Tools > Menu UI > Build Player Preview: ảnh idle của nhân vật ở giữa tab Trang bị, kèm VFX vfx_menu_Ring dưới chân.
+// Tools > Menu UI > Build Player Preview: ảnh nhân vật (artwork Asset 255@2x) ở giữa tab Trang bị, đứng trên bệ của VFX vfx_menu_Ring.
 // Canvas là Screen Space - Overlay nên particle không vẽ trực tiếp lên UI được:
 // - "MenuVFXStage" (ngoài Canvas, ở xa map): camera riêng chỉ chụp layer MenuVFX vào RenderTexture.
 // - "PlayerPreview" (trong EquipmentTab): RawImage hiện RenderTexture (shader UI/Additive), ảnh nhân vật đè lên trên.
@@ -17,20 +17,23 @@ public static class PlayerPreviewBuilder
     private const string StageName = "MenuVFXStage";
     private const string RootName = "PlayerPreview";
     private const string VfxPrefabPath = "Assets/Phong Design/Prefabs/Prefabs_2/vfx_menu_Ring.prefab";
-    private const string PlayerSpritePath = "Assets/Resources/Sprites/Player/Idle/IDLE - 00.png";
-    private const string PlayerSpriteName = "IDLE - 00_0";
-    private const string TexturePath = "Assets/Resources/UI/MenuVFX.renderTexture";
+    private const string PlayerSpritePath = "Assets/Resources/Sprites/UI/3. TRANG BỊ/Asset 255@2x.png";
+    private const string TexturePath = "Assets/Resources/Sprites/UI/MenuVFX.renderTexture";
     private const string MaterialPath = "Assets/Resources/Shaders/UIAdditive.mat";
 
     // Sân khấu đặt xa map để camera game không bao giờ thấy (dù đã loại layer khỏi camera game).
     private static readonly Vector3 StagePosition = new Vector3(0, -1000, 0);
-    // Camera VFX: nhìn thẳng như camera game; vòng nằm ở 1/4 dưới của khung hình.
-    private const float CameraSize = 5f;
+    // Camera VFX: nhìn thẳng như camera game; bệ của vòng nằm ở ~1/4 dưới khung hình, cột sáng phía trên.
+    private const float CameraSize = 7f;
+    private const float CameraY = 3.6f;
     private const int TextureSize = 1024;
 
-    private static readonly Vector2 FeetPosition = new Vector2(0, -760);
-    private const float PlayerHeight = 1300f;
-    private const float VfxSize = 1800f;
+    // Chân nhân vật (pivot đáy của ảnh), cao theo kích thước gốc của sprite (612x1488).
+    private static readonly Vector2 FeetPosition = new Vector2(0, -678);
+    private const float PlayerHeight = 1488f;
+    // RawImage: tâm bệ trong RenderTexture ở ~25% từ đáy, rộng ~49% khung -> bệ rộng ~1000px, tâm ở y ≈ -650.
+    private static readonly Vector2 VfxPosition = new Vector2(0, -134);
+    private const float VfxSize = 2048f;
 
     [MenuItem("Tools/Menu UI/Build Player Preview")]
     public static void Build()
@@ -42,10 +45,10 @@ public static class PlayerPreviewBuilder
             return;
         }
         var vfxPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(VfxPrefabPath);
-        var playerSprite = AssetDatabase.LoadAllAssetsAtPath(PlayerSpritePath).OfType<Sprite>().FirstOrDefault(s => s.name == PlayerSpriteName);
+        var playerSprite = AssetDatabase.LoadAssetAtPath<Sprite>(PlayerSpritePath);
         if (vfxPrefab == null || playerSprite == null)
         {
-            EditorUtility.DisplayDialog("Menu UI", $"Không tìm thấy {VfxPrefabPath} hoặc sprite {PlayerSpriteName}.", "OK");
+            EditorUtility.DisplayDialog("Menu UI", $"Không tìm thấy {VfxPrefabPath} hoặc {PlayerSpritePath}.", "OK");
             return;
         }
         int layer = EnsureLayer(LayerName);
@@ -73,7 +76,7 @@ public static class PlayerPreviewBuilder
         var camGo = new GameObject("MenuVFXCamera");
         camGo.layer = layer;
         camGo.transform.SetParent(stage.transform, false);
-        camGo.transform.localPosition = new Vector3(0, CameraSize * 0.5f, -10);
+        camGo.transform.localPosition = new Vector3(0, CameraY, -10);
         var cam = camGo.AddComponent<Camera>();
         cam.orthographic = true;
         cam.orthographicSize = CameraSize;
@@ -113,11 +116,11 @@ public static class PlayerPreviewBuilder
         root.SetSiblingIndex(equipView != null ? equipView.GetSiblingIndex() + 1 : 0);
         root.gameObject.AddComponent<MenuVFXView>().stage = stage;
 
-        // Vòng (gốc của prefab) nằm ở 1/4 dưới RawImage, trùng với chân nhân vật.
+        // Bệ của vòng nằm ở 1/4 dưới RawImage, dưới chân nhân vật.
         var vfxRect = NewRect("VFX", root);
         vfxRect.anchorMin = vfxRect.anchorMax = new Vector2(0.5f, 0.5f);
         vfxRect.sizeDelta = new Vector2(VfxSize, VfxSize);
-        vfxRect.anchoredPosition = FeetPosition + new Vector2(0, VfxSize * 0.25f);
+        vfxRect.anchoredPosition = VfxPosition;
         var raw = vfxRect.gameObject.AddComponent<RawImage>();
         raw.texture = texture;
         raw.material = material;

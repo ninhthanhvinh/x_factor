@@ -1,0 +1,4771 @@
+fileFormatVersion: 2
+guid: 03e6d26611ae1a345a5c7fe83c3e7ed0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2980001696971457233
+    second: khoi  PARALLAX_0
+  - first:
+      213: -7465537322194762009
+    second: khoi  PARALLAX_1
+  - first:
+      213: -1833098519341736639
+    second: khoi  PARALLAX_2
+  - first:
+      213: -9179044973568295222
+    second: khoi  PARALLAX_3
+  - first:
+      213: -533192250615516053
+    second: khoi  PARALLAX_4
+  - first:
+      213: 6358169995524143484
+    second: khoi  PARALLAX_5
+  - first:
+      213: -3184177137291087360
+    second: khoi  PARALLAX_6
+  - first:
+      213: 4722335139492751622
+    second: khoi  PARALLAX_7
+  - first:
+      213: -7540370624955877040
+    second: khoi  PARALLAX_8
+  - first:
+      213: -9019433317524655454
+    second: khoi  PARALLAX_9
+  - first:
+      213: 4265429837972478202
+    second: khoi  PARALLAX_10
+  - first:
+      213: -7313573648395287508
+    second: khoi  PARALLAX_11
+  - first:
+      213: -1856512950240139272
+    second: khoi  PARALLAX_12
+  - first:
+      213: 1998775646429728287
+    second: khoi  PARALLAX_13
+  - first:
+      213: -3649332089173930920
+    second: khoi  PARALLAX_14
+  - first:
+      213: 8072628804512762667
+    second: khoi  PARALLAX_15
+  - first:
+      213: -697096812594908294
+    second: khoi  PARALLAX_16
+  - first:
+      213: -2435060061894431838
+    second: khoi  PARALLAX_17
+  - first:
+      213: 6354925341642967002
+    second: khoi  PARALLAX_18
+  - first:
+      213: -1271378679782088168
+    second: khoi  PARALLAX_19
+  - first:
+      213: -7726458912385700633
+    second: khoi  PARALLAX_20
+  - first:
+      213: 112895939367563525
+    second: khoi  PARALLAX_21
+  - first:
+      213: 2766989763910113293
+    second: khoi  PARALLAX_22
+  - first:
+      213: -2123017267881282189
+    second: khoi  PARALLAX_23
+  - first:
+      213: -3680263663809154201
+    second: khoi  PARALLAX_24
+  - first:
+      213: -1365260244870553774
+    second: khoi  PARALLAX_25
+  - first:
+      213: -7377106817455102864
+    second: khoi  PARALLAX_26
+  - first:
+      213: 6095022157776338731
+    second: khoi  PARALLAX_27
+  - first:
+      213: 2624973332115260315
+    second: khoi  PARALLAX_28
+  - first:
+      213: -6465364160074439883
+    second: khoi  PARALLAX_29
+  - first:
+      213: -1466796168198486165
+    second: khoi  PARALLAX_30
+  - first:
+      213: 5867591966861063129
+    second: khoi  PARALLAX_31
+  - first:
+      213: -4741733880729684532
+    second: khoi  PARALLAX_32
+  - first:
+      213: 1591853999726667102
+    second: khoi  PARALLAX_33
+  - first:
+      213: 2669265799909734423
+    second: khoi  PARALLAX_34
+  - first:
+      213: 9184879833413478973
+    second: khoi  PARALLAX_35
+  - first:
+      213: 6437239681582431676
+    second: khoi  PARALLAX_36
+  - first:
+      213: -6283994868826451755
+    second: khoi  PARALLAX_37
+  - first:
+      213: -5580996376850851137
+    second: khoi  PARALLAX_38
+  - first:
+      213: 724075749911387952
+    second: khoi  PARALLAX_39
+  - first:
+      213: -7106768904663530102
+    second: khoi  PARALLAX_40
+  - first:
+      213: -2655758819607097920
+    second: khoi  PARALLAX_41
+  - first:
+      213: 6940423812758133324
+    second: khoi  PARALLAX_42
+  - first:
+      213: -7324189527665772002
+    second: khoi  PARALLAX_43
+  - first:
+      213: 1554950807178842695
+    second: khoi  PARALLAX_44
+  - first:
+      213: 2326472260282532706
+    second: khoi  PARALLAX_45
+  - first:
+      213: 3283478608340849714
+    second: khoi  PARALLAX_46
+  - first:
+      213: 7177321786840265070
+    second: khoi  PARALLAX_47
+  - first:
+      213: -6708844723643448496
+    second: khoi  PARALLAX_48
+  - first:
+      213: -4914669072973123358
+    second: khoi  PARALLAX_49
+  - first:
+      213: -5565508213160108798
+    second: khoi  PARALLAX_50
+  - first:
+      213: 2942479678632644197
+    second: khoi  PARALLAX_51
+  - first:
+      213: 5627254169530936057
+    second: khoi  PARALLAX_52
+  - first:
+      213: 6113340140247980864
+    second: khoi  PARALLAX_53
+  - first:
+      213: 6748566988466430662
+    second: khoi  PARALLAX_54
+  - first:
+      213: 8776517810403916727
+    second: khoi  PARALLAX_55
+  - first:
+      213: 6462289499791351376
+    second: khoi  PARALLAX_56
+  - first:
+      213: -4129536813165201057
+    second: khoi  PARALLAX_57
+  - first:
+      213: 6371831558032958562
+    second: khoi  PARALLAX_58
+  - first:
+      213: -7529061283761573818
+    second: khoi  PARALLAX_59
+  - first:
+      213: 7904755685345466785
+    second: khoi  PARALLAX_60
+  - first:
+      213: -8757122078238643083
+    second: khoi  PARALLAX_61
+  - first:
+      213: -2211538007531037419
+    second: khoi  PARALLAX_62
+  - first:
+      213: 3155978152383565040
+    second: khoi  PARALLAX_63
+  - first:
+      213: 7140483470923997695
+    second: khoi  PARALLAX_64
+  - first:
+      213: -6805353779042003490
+    second: khoi  PARALLAX_65
+  - first:
+      213: 975183338995648759
+    second: khoi  PARALLAX_66
+  - first:
+      213: -2014828192350064013
+    second: khoi  PARALLAX_67
+  - first:
+      213: -5644979081087160166
+    second: khoi  PARALLAX_68
+  - first:
+      213: 7741218758974983079
+    second: khoi  PARALLAX_69
+  - first:
+      213: 4061819818664056891
+    second: khoi  PARALLAX_70
+  - first:
+      213: -5992060674977162980
+    second: khoi  PARALLAX_71
+  - first:
+      213: 7430775837537293020
+    second: khoi  PARALLAX_72
+  - first:
+      213: 1785700036538784748
+    second: khoi  PARALLAX_73
+  - first:
+      213: 2316831777744349452
+    second: khoi  PARALLAX_74
+  - first:
+      213: 6058953982668931249
+    second: khoi  PARALLAX_75
+  - first:
+      213: -2126790839726420550
+    second: khoi  PARALLAX_76
+  - first:
+      213: 2304622413411408332
+    second: khoi  PARALLAX_77
+  - first:
+      213: 8363922086768171266
+    second: khoi  PARALLAX_78
+  - first:
+      213: 2551066337516339388
+    second: khoi  PARALLAX_79
+  - first:
+      213: -6016459174095267940
+    second: khoi  PARALLAX_80
+  - first:
+      213: -6170799273398812709
+    second: khoi  PARALLAX_81
+  - first:
+      213: 8117909666514815570
+    second: khoi  PARALLAX_82
+  - first:
+      213: -3060992042856224639
+    second: khoi  PARALLAX_83
+  - first:
+      213: 4116818062279773163
+    second: khoi  PARALLAX_84
+  - first:
+      213: -3837346227247394837
+    second: khoi  PARALLAX_85
+  - first:
+      213: -1013696676345750673
+    second: khoi  PARALLAX_86
+  - first:
+      213: 7708196583214806343
+    second: khoi  PARALLAX_87
+  - first:
+      213: 4829014526460666304
+    second: khoi  PARALLAX_88
+  - first:
+      213: -7895734590496789221
+    second: khoi  PARALLAX_89
+  - first:
+      213: -4527100062569422818
+    second: khoi  PARALLAX_90
+  - first:
+      213: 2289492635466006057
+    second: khoi  PARALLAX_91
+  - first:
+      213: -1743139474780968430
+    second: khoi  PARALLAX_92
+  - first:
+      213: 5808754130962120679
+    second: khoi  PARALLAX_93
+  - first:
+      213: -6219826579519803944
+    second: khoi  PARALLAX_94
+  - first:
+      213: -435248970202124836
+    second: khoi  PARALLAX_95
+  - first:
+      213: -4172014674700076792
+    second: khoi  PARALLAX_96
+  - first:
+      213: 3494536832858143274
+    second: khoi  PARALLAX_97
+  - first:
+      213: -7811477550935472631
+    second: khoi  PARALLAX_98
+  - first:
+      213: 7523211748540280562
+    second: khoi  PARALLAX_99
+  - first:
+      213: 7741569089432046589
+    second: khoi  PARALLAX_100
+  - first:
+      213: -9093125284734635963
+    second: khoi  PARALLAX_101
+  - first:
+      213: 6004063716804844474
+    second: khoi  PARALLAX_102
+  - first:
+      213: 5936308142594185975
+    second: khoi  PARALLAX_103
+  - first:
+      213: -276393945094543073
+    second: khoi  PARALLAX_104
+  - first:
+      213: -3834755669550552731
+    second: khoi  PARALLAX_105
+  - first:
+      213: -2677946672044410123
+    second: khoi  PARALLAX_106
+  - first:
+      213: -974875023951252115
+    second: khoi  PARALLAX_107
+  - first:
+      213: -2301970881831037412
+    second: khoi  PARALLAX_108
+  - first:
+      213: 2958559238428042985
+    second: khoi  PARALLAX_109
+  - first:
+      213: 3019456609473503423
+    second: khoi  PARALLAX_110
+  - first:
+      213: 2384444147237293864
+    second: khoi  PARALLAX_111
+  - first:
+      213: -3895598307667498980
+    second: khoi  PARALLAX_112
+  - first:
+      213: 494087207446828886
+    second: khoi  PARALLAX_113
+  - first:
+      213: 2007203366278773891
+    second: khoi  PARALLAX_114
+  - first:
+      213: -1193926551895552186
+    second: khoi  PARALLAX_115
+  - first:
+      213: 5969743059682828657
+    second: khoi  PARALLAX_116
+  - first:
+      213: 3276412308625115065
+    second: khoi  PARALLAX_117
+  - first:
+      213: -2496177770738234075
+    second: khoi  PARALLAX_118
+  - first:
+      213: 6284349172568451503
+    second: khoi  PARALLAX_119
+  - first:
+      213: 6748122376289181974
+    second: khoi  PARALLAX_120
+  - first:
+      213: -576299071780469554
+    second: khoi  PARALLAX_121
+  - first:
+      213: -5367988352781290902
+    second: khoi  PARALLAX_122
+  - first:
+      213: 7695618313403363795
+    second: khoi  PARALLAX_123
+  - first:
+      213: 1759910993285007835
+    second: khoi  PARALLAX_124
+  - first:
+      213: 7793618338279504876
+    second: khoi  PARALLAX_125
+  - first:
+      213: -2120051128124571362
+    second: khoi  PARALLAX_126
+  - first:
+      213: -28217429805950621
+    second: khoi  PARALLAX_127
+  - first:
+      213: -5815241019463389681
+    second: khoi  PARALLAX_128
+  - first:
+      213: -3067174911073333340
+    second: khoi  PARALLAX_129
+  - first:
+      213: -3401898250577928433
+    second: khoi  PARALLAX_130
+  - first:
+      213: -3456329779044251052
+    second: khoi  PARALLAX_131
+  - first:
+      213: -1009142031163120888
+    second: khoi  PARALLAX_132
+  - first:
+      213: 6751799668051584917
+    second: khoi  PARALLAX_133
+  - first:
+      213: -4746959816560662166
+    second: khoi  PARALLAX_134
+  - first:
+      213: 5481108260696947344
+    second: khoi  PARALLAX_135
+  - first:
+      213: -880687383420766247
+    second: khoi  PARALLAX_136
+  - first:
+      213: 1191961575725854549
+    second: khoi  PARALLAX_137
+  - first:
+      213: -6201503293192389451
+    second: khoi  PARALLAX_138
+  - first:
+      213: -4330312480409784912
+    second: khoi  PARALLAX_139
+  - first:
+      213: -6899948817406626675
+    second: khoi  PARALLAX_140
+  - first:
+      213: 867611727128145396
+    second: khoi  PARALLAX_141
+  - first:
+      213: -4810958294178995859
+    second: khoi  PARALLAX_142
+  - first:
+      213: -4742867171669764357
+    second: khoi  PARALLAX_143
+  - first:
+      213: 6186082651394477072
+    second: khoi  PARALLAX_144
+  - first:
+      213: -6776380311486508542
+    second: khoi  PARALLAX_145
+  - first:
+      213: -3128440069798713127
+    second: khoi  PARALLAX_146
+  - first:
+      213: -9112530524547837956
+    second: khoi  PARALLAX_147
+  - first:
+      213: -8443804633457797586
+    second: khoi  PARALLAX_148
+  - first:
+      213: -9062981107818082804
+    second: khoi  PARALLAX_149
+  - first:
+      213: 1225872623828274859
+    second: khoi  PARALLAX_150
+  - first:
+      213: -4624707526998717242
+    second: khoi  PARALLAX_151
+  - first:
+      213: 2959599008494694664
+    second: khoi  PARALLAX_152
+  - first:
+      213: 4987964491383448562
+    second: khoi  PARALLAX_153
+  - first:
+      213: 6355221447471007625
+    second: khoi  PARALLAX_154
+  - first:
+      213: -1882557505740823081
+    second: khoi  PARALLAX_155
+  - first:
+      213: -315957339572596330
+    second: khoi  PARALLAX_156
+  - first:
+      213: 5699618334697814123
+    second: khoi  PARALLAX_157
+  - first:
+      213: 9079996633705316705
+    second: khoi  PARALLAX_158
+  - first:
+      213: 3380560074619127846
+    second: khoi  PARALLAX_159
+  - first:
+      213: -4355191088586929541
+    second: khoi  PARALLAX_160
+  - first:
+      213: -9154190441194684085
+    second: khoi  PARALLAX_161
+  - first:
+      213: 2680025658608654636
+    second: khoi  PARALLAX_162
+  - first:
+      213: -4592325947170996160
+    second: khoi  PARALLAX_163
+  - first:
+      213: 6803690766613773066
+    second: khoi  PARALLAX_164
+  - first:
+      213: 1010424003946290569
+    second: khoi  PARALLAX_165
+  - first:
+      213: -6265946870438092934
+    second: khoi  PARALLAX_166
+  - first:
+      213: -5835624151504206078
+    second: khoi  PARALLAX_167
+  - first:
+      213: 8975481516904082464
+    second: khoi  PARALLAX_168
+  - first:
+      213: 5663143576234528453
+    second: khoi  PARALLAX_169
+  - first:
+      213: 7906767029986867372
+    second: khoi  PARALLAX_170
+  - first:
+      213: 3555092814189695155
+    second: khoi  PARALLAX_171
+  - first:
+      213: 8892989678227877542
+    second: khoi  PARALLAX_172
+  - first:
+      213: 5636623484761749025
+    second: khoi  PARALLAX_173
+  - first:
+      213: -1190199143934416223
+    second: khoi  PARALLAX_174
+  - first:
+      213: -7787708415545055614
+    second: khoi  PARALLAX_175
+  - first:
+      213: 4622529680266544262
+    second: khoi  PARALLAX_176
+  - first:
+      213: -758934849157686027
+    second: khoi  PARALLAX_177
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: khoi  PARALLAX_0
+      rect:
+        serializedVersion: 2
+        x: 2612
+        y: 1684
+        width: 556
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d74fdce38e4a6d0800000000000000
+      internalID: -2980001696971457233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_1
+      rect:
+        serializedVersion: 2
+        x: 3161
+        y: 1684
+        width: 513
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6092d0c55156890800000000000000
+      internalID: -7465537322194762009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_2
+      rect:
+        serializedVersion: 2
+        x: 3422
+        y: 1725
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d575cdb968f86e0800000000000000
+      internalID: -1833098519341736639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_3
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 0
+        width: 6881
+        height: 1689
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace702daa3b7d9080800000000000000
+      internalID: -9179044973568295222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_4
+      rect:
+        serializedVersion: 2
+        x: 3138
+        y: 1679
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6432191978b998f0800000000000000
+      internalID: -533192250615516053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_5
+      rect:
+        serializedVersion: 2
+        x: 3386
+        y: 1687
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7973c48ce1cc3850800000000000000
+      internalID: 6358169995524143484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_6
+      rect:
+        serializedVersion: 2
+        x: 3150
+        y: 1677
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00238dd93c78fc3d0800000000000000
+      internalID: -3184177137291087360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_7
+      rect:
+        serializedVersion: 2
+        x: 3170
+        y: 1679
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6096fc31aca198140800000000000000
+      internalID: 4722335139492751622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_8
+      rect:
+        serializedVersion: 2
+        x: 3175
+        y: 1679
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059f6b00ed83b5790800000000000000
+      internalID: -7540370624955877040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_9
+      rect:
+        serializedVersion: 2
+        x: 3207
+        y: 1673
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2be994f2984d280800000000000000
+      internalID: -9019433317524655454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_10
+      rect:
+        serializedVersion: 2
+        x: 3315
+        y: 1673
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af893b2a6d9d13b30800000000000000
+      internalID: 4265429837972478202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_11
+      rect:
+        serializedVersion: 2
+        x: 3395
+        y: 1674
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24cdb80487f08a90800000000000000
+      internalID: -7313573648395287508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_12
+      rect:
+        serializedVersion: 2
+        x: 3432
+        y: 1678
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f72608de475c36e0800000000000000
+      internalID: -1856512950240139272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_13
+      rect:
+        serializedVersion: 2
+        x: 3195
+        y: 1671
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e45274cd31dbb10800000000000000
+      internalID: 1998775646429728287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_14
+      rect:
+        serializedVersion: 2
+        x: 3311
+        y: 1667
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c8a55ccc7fa5dc0800000000000000
+      internalID: -3649332089173930920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_15
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 1667
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bc198802db70070800000000000000
+      internalID: 8072628804512762667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_16
+      rect:
+        serializedVersion: 2
+        x: 3459
+        y: 1666
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73393f642a6356f0800000000000000
+      internalID: -697096812594908294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_17
+      rect:
+        serializedVersion: 2
+        x: 3252
+        y: 1664
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abaa0476cde43ed0800000000000000
+      internalID: -2435060061894431838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_18
+      rect:
+        serializedVersion: 2
+        x: 3259
+        y: 1656
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7c1caadea313850800000000000000
+      internalID: 6354925341642967002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_19
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 1660
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8126598a3d72b5ee0800000000000000
+      internalID: -1271378679782088168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_20
+      rect:
+        serializedVersion: 2
+        x: 3486
+        y: 1659
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec69934e8a16c490800000000000000
+      internalID: -7726458912385700633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_21
+      rect:
+        serializedVersion: 2
+        x: 3125
+        y: 1654
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501769a3246119100800000000000000
+      internalID: 112895939367563525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_22
+      rect:
+        serializedVersion: 2
+        x: 3155
+        y: 1652
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d081107b782566620800000000000000
+      internalID: 2766989763910113293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_23
+      rect:
+        serializedVersion: 2
+        x: 3205
+        y: 1650
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3757ae70b078982e0800000000000000
+      internalID: -2123017267881282189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_24
+      rect:
+        serializedVersion: 2
+        x: 3265
+        y: 1651
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763b0e652b31decc0800000000000000
+      internalID: -3680263663809154201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_25
+      rect:
+        serializedVersion: 2
+        x: 3275
+        y: 1653
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f178e6a0f9d0de0800000000000000
+      internalID: -1365260244870553774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_26
+      rect:
+        serializedVersion: 2
+        x: 3287
+        y: 1648
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074e9736f604f9990800000000000000
+      internalID: -7377106817455102864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_27
+      rect:
+        serializedVersion: 2
+        x: 3386
+        y: 1651
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fb4641c5ed59450800000000000000
+      internalID: 6095022157776338731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_28
+      rect:
+        serializedVersion: 2
+        x: 3413
+        y: 1646
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b938a9d7657cd6420800000000000000
+      internalID: 2624973332115260315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_29
+      rect:
+        serializedVersion: 2
+        x: 3425
+        y: 1648
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533a8372d896646a0800000000000000
+      internalID: -6465364160074439883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_30
+      rect:
+        serializedVersion: 2
+        x: 3477
+        y: 1648
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6700ac08a4e4abe0800000000000000
+      internalID: -1466796168198486165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_31
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 1640
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d370b75ecfdd6150800000000000000
+      internalID: 5867591966861063129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_32
+      rect:
+        serializedVersion: 2
+        x: 2981
+        y: 1640
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc53ca3882af13eb0800000000000000
+      internalID: -4741733880729684532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_33
+      rect:
+        serializedVersion: 2
+        x: 3108
+        y: 1646
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e552efb57c6671610800000000000000
+      internalID: 1591853999726667102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_34
+      rect:
+        serializedVersion: 2
+        x: 3161
+        y: 1643
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718f7b64a132b0520800000000000000
+      internalID: 2669265799909734423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_35
+      rect:
+        serializedVersion: 2
+        x: 3187
+        y: 1642
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a624f7b8f377f70800000000000000
+      internalID: 9184879833413478973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_36
+      rect:
+        serializedVersion: 2
+        x: 3208
+        y: 1642
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbdf4ca626ba55950800000000000000
+      internalID: 6437239681582431676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_37
+      rect:
+        serializedVersion: 2
+        x: 3221
+        y: 1638
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0d839f5f3cac8a0800000000000000
+      internalID: -6283994868826451755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_38
+      rect:
+        serializedVersion: 2
+        x: 3262
+        y: 1640
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba10195d515c82b0800000000000000
+      internalID: -5580996376850851137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_39
+      rect:
+        serializedVersion: 2
+        x: 3268
+        y: 1645
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f51f7ee0f6c0a00800000000000000
+      internalID: 724075749911387952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_40
+      rect:
+        serializedVersion: 2
+        x: 3281
+        y: 1643
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a850db0a55faf5d90800000000000000
+      internalID: -7106768904663530102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_41
+      rect:
+        serializedVersion: 2
+        x: 3364
+        y: 1638
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd4534ac69d42bd0800000000000000
+      internalID: -2655758819607097920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_42
+      rect:
+        serializedVersion: 2
+        x: 3380
+        y: 1640
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a5c1e8fa6515060800000000000000
+      internalID: 6940423812758133324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_43
+      rect:
+        serializedVersion: 2
+        x: 3385
+        y: 1643
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a78d70e604b5a90800000000000000
+      internalID: -7324189527665772002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_44
+      rect:
+        serializedVersion: 2
+        x: 3394
+        y: 1639
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7421a19458b449510800000000000000
+      internalID: 1554950807178842695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_45
+      rect:
+        serializedVersion: 2
+        x: 3440
+        y: 1640
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263c0fdc13a494020800000000000000
+      internalID: 2326472260282532706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_46
+      rect:
+        serializedVersion: 2
+        x: 3453
+        y: 1640
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23410cdc562419d20800000000000000
+      internalID: 3283478608340849714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_47
+      rect:
+        serializedVersion: 2
+        x: 3501
+        y: 1641
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6139475328fa9360800000000000000
+      internalID: 7177321786840265070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_48
+      rect:
+        serializedVersion: 2
+        x: 3014
+        y: 1636
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0538af1d44565e2a0800000000000000
+      internalID: -6708844723643448496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_49
+      rect:
+        serializedVersion: 2
+        x: 3041
+        y: 1639
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0b6d464869bcbb0800000000000000
+      internalID: -4914669072973123358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_50
+      rect:
+        serializedVersion: 2
+        x: 3111
+        y: 1639
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d921874c753c2b0800000000000000
+      internalID: -5565508213160108798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_51
+      rect:
+        serializedVersion: 2
+        x: 3156
+        y: 1637
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e44b38da9c5d820800000000000000
+      internalID: 2942479678632644197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_52
+      rect:
+        serializedVersion: 2
+        x: 3179
+        y: 1639
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa2abb4ad5081e40800000000000000
+      internalID: 5627254169530936057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_53
+      rect:
+        serializedVersion: 2
+        x: 3185
+        y: 1629
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b1e9ab772f6d450800000000000000
+      internalID: 6113340140247980864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_54
+      rect:
+        serializedVersion: 2
+        x: 3214
+        y: 1629
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2287aabe9b7ad50800000000000000
+      internalID: 6748566988466430662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_55
+      rect:
+        serializedVersion: 2
+        x: 3279
+        y: 1634
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bbb306d2747cc970800000000000000
+      internalID: 8776517810403916727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_56
+      rect:
+        serializedVersion: 2
+        x: 3315
+        y: 1633
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05edcc6bf0aaea950800000000000000
+      internalID: 6462289499791351376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_57
+      rect:
+        serializedVersion: 2
+        x: 3319
+        y: 1634
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59b36cc520f0b6c0800000000000000
+      internalID: -4129536813165201057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_58
+      rect:
+        serializedVersion: 2
+        x: 3374
+        y: 1634
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264ad29ea0b4d6850800000000000000
+      internalID: 6371831558032958562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_59
+      rect:
+        serializedVersion: 2
+        x: 3394
+        y: 1634
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640be3137a6638790800000000000000
+      internalID: -7529061283761573818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_60
+      rect:
+        serializedVersion: 2
+        x: 3403
+        y: 1631
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a914452a6553bd60800000000000000
+      internalID: 7904755685345466785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_61
+      rect:
+        serializedVersion: 2
+        x: 3449
+        y: 1635
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57cead7fdd3787680800000000000000
+      internalID: -8757122078238643083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_62
+      rect:
+        serializedVersion: 2
+        x: 3479
+        y: 1629
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d56dd36e90f41e0800000000000000
+      internalID: -2211538007531037419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_63
+      rect:
+        serializedVersion: 2
+        x: 2951
+        y: 1628
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc47b398694ccb20800000000000000
+      internalID: 3155978152383565040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_64
+      rect:
+        serializedVersion: 2
+        x: 3028
+        y: 1631
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff129f882e7181360800000000000000
+      internalID: 7140483470923997695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_65
+      rect:
+        serializedVersion: 2
+        x: 3084
+        y: 1632
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5d6555bc68e81a0800000000000000
+      internalID: -6805353779042003490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_66
+      rect:
+        serializedVersion: 2
+        x: 3096
+        y: 1630
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f807bf741c888d00800000000000000
+      internalID: 975183338995648759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_67
+      rect:
+        serializedVersion: 2
+        x: 3109
+        y: 1631
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372388f1f64e904e0800000000000000
+      internalID: -2014828192350064013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_68
+      rect:
+        serializedVersion: 2
+        x: 3131
+        y: 1627
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90f9432f6109a1b0800000000000000
+      internalID: -5644979081087160166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_69
+      rect:
+        serializedVersion: 2
+        x: 3143
+        y: 1630
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab4b4152755e6b60800000000000000
+      internalID: 7741218758974983079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_70
+      rect:
+        serializedVersion: 2
+        x: 3178
+        y: 1630
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38dc19ca9b7e5830800000000000000
+      internalID: 4061819818664056891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_71
+      rect:
+        serializedVersion: 2
+        x: 3222
+        y: 1628
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19166b309ce7dca0800000000000000
+      internalID: -5992060674977162980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_72
+      rect:
+        serializedVersion: 2
+        x: 3232
+        y: 1628
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd257f9114b6f1760800000000000000
+      internalID: 7430775837537293020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_73
+      rect:
+        serializedVersion: 2
+        x: 3243
+        y: 1607
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebdb41e8b418c810800000000000000
+      internalID: 1785700036538784748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_74
+      rect:
+        serializedVersion: 2
+        x: 3255
+        y: 1630
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09e9cc0a3a072020800000000000000
+      internalID: 2316831777744349452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_75
+      rect:
+        serializedVersion: 2
+        x: 3275
+        y: 1629
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b08b67ab8ab51450800000000000000
+      internalID: 6058953982668931249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_76
+      rect:
+        serializedVersion: 2
+        x: 3287
+        y: 1630
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd4d8edffe1c72e0800000000000000
+      internalID: -2126790839726420550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_77
+      rect:
+        serializedVersion: 2
+        x: 3332
+        y: 1624
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc95ac4efd9abff10800000000000000
+      internalID: 2304622413411408332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_78
+      rect:
+        serializedVersion: 2
+        x: 3336
+        y: 1625
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2095cdee2de921470800000000000000
+      internalID: 8363922086768171266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_79
+      rect:
+        serializedVersion: 2
+        x: 3349
+        y: 1624
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb04e1e5155376320800000000000000
+      internalID: 2551066337516339388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_80
+      rect:
+        serializedVersion: 2
+        x: 3356
+        y: 1627
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97596af14e318ca0800000000000000
+      internalID: -6016459174095267940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_81
+      rect:
+        serializedVersion: 2
+        x: 3364
+        y: 1624
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf33d051caec5aa0800000000000000
+      internalID: -6170799273398812709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_82
+      rect:
+        serializedVersion: 2
+        x: 3370
+        y: 1628
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a4357c4db98a070800000000000000
+      internalID: 8117909666514815570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_83
+      rect:
+        serializedVersion: 2
+        x: 3391
+        y: 1627
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188e14174fb2585d0800000000000000
+      internalID: -3060992042856224639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_84
+      rect:
+        serializedVersion: 2
+        x: 3399
+        y: 1631
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb091f3730e12930800000000000000
+      internalID: 4116818062279773163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_85
+      rect:
+        serializedVersion: 2
+        x: 3399
+        y: 1622
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: befcbbcffe10fbac0800000000000000
+      internalID: -3837346227247394837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_86
+      rect:
+        serializedVersion: 2
+        x: 3458
+        y: 1630
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6bda606e30aee1f0800000000000000
+      internalID: -1013696676345750673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_87
+      rect:
+        serializedVersion: 2
+        x: 3468
+        y: 1627
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745f561e3f309fa60800000000000000
+      internalID: 7708196583214806343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_88
+      rect:
+        serializedVersion: 2
+        x: 3497
+        y: 1622
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1a3e8602b140340800000000000000
+      internalID: 4829014526460666304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_89
+      rect:
+        serializedVersion: 2
+        x: 3500
+        y: 1630
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1dacac2937bc6290800000000000000
+      internalID: -7895734590496789221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_90
+      rect:
+        serializedVersion: 2
+        x: 3528
+        y: 1630
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10a6eb8a728c21c0800000000000000
+      internalID: -4527100062569422818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_91
+      rect:
+        serializedVersion: 2
+        x: 2921
+        y: 1621
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ef2d4fb69e5cf10800000000000000
+      internalID: 2289492635466006057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_92
+      rect:
+        serializedVersion: 2
+        x: 3023
+        y: 1621
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a28bb12ef1fc7e0800000000000000
+      internalID: -1743139474780968430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_93
+      rect:
+        serializedVersion: 2
+        x: 3059
+        y: 1620
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef74932b17dc9050800000000000000
+      internalID: 5808754130962120679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_94
+      rect:
+        serializedVersion: 2
+        x: 3078
+        y: 1621
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd60331eacbea9a0800000000000000
+      internalID: -6219826579519803944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_95
+      rect:
+        serializedVersion: 2
+        x: 3087
+        y: 1617
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd6f3e1e5fa5f9f0800000000000000
+      internalID: -435248970202124836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_96
+      rect:
+        serializedVersion: 2
+        x: 3099
+        y: 1624
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809f8c4f1c60a16c0800000000000000
+      internalID: -4172014674700076792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_97
+      rect:
+        serializedVersion: 2
+        x: 3107
+        y: 1617
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a37011cb61f7030800000000000000
+      internalID: 3494536832858143274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_98
+      rect:
+        serializedVersion: 2
+        x: 3207
+        y: 1617
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9068d8ded8e089390800000000000000
+      internalID: -7811477550935472631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_99
+      rect:
+        serializedVersion: 2
+        x: 3225
+        y: 1616
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fee9c1c931d76860800000000000000
+      internalID: 7523211748540280562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_100
+      rect:
+        serializedVersion: 2
+        x: 3279
+        y: 1619
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbcdbbf1149f6b60800000000000000
+      internalID: 7741569089432046589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_101
+      rect:
+        serializedVersion: 2
+        x: 3308
+        y: 1619
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540f4412bbabec180800000000000000
+      internalID: -9093125284734635963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_102
+      rect:
+        serializedVersion: 2
+        x: 3322
+        y: 1617
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abbd6f8b328b25350800000000000000
+      internalID: 6004063716804844474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_103
+      rect:
+        serializedVersion: 2
+        x: 3351
+        y: 1612
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fad594cdc0026250800000000000000
+      internalID: 5936308142594185975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_104
+      rect:
+        serializedVersion: 2
+        x: 3372
+        y: 1615
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19229cdb2d0a2cf0800000000000000
+      internalID: -276393945094543073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_105
+      rect:
+        serializedVersion: 2
+        x: 3385
+        y: 1617
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5692604390638cac0800000000000000
+      internalID: -3834755669550552731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_106
+      rect:
+        serializedVersion: 2
+        x: 3398
+        y: 1625
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa7a5da0b506dad0800000000000000
+      internalID: -2677946672044410123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_107
+      rect:
+        serializedVersion: 2
+        x: 3418
+        y: 1623
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d653cf0b45c8872f0800000000000000
+      internalID: -974875023951252115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_108
+      rect:
+        serializedVersion: 2
+        x: 3424
+        y: 1618
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c161b29eda1cd00e0800000000000000
+      internalID: -2301970881831037412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_109
+      rect:
+        serializedVersion: 2
+        x: 3431
+        y: 1620
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e62475c3f9ee0920800000000000000
+      internalID: 2958559238428042985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_110
+      rect:
+        serializedVersion: 2
+        x: 3465
+        y: 1618
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0af5ed9c347e920800000000000000
+      internalID: 3019456609473503423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_111
+      rect:
+        serializedVersion: 2
+        x: 3549
+        y: 1624
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f86de815f371120800000000000000
+      internalID: 2384444147237293864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_112
+      rect:
+        serializedVersion: 2
+        x: 3555
+        y: 1618
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18addb9afd00f9c0800000000000000
+      internalID: -3895598307667498980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_113
+      rect:
+        serializedVersion: 2
+        x: 2916
+        y: 1614
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657dee782b95bd600800000000000000
+      internalID: 494087207446828886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_114
+      rect:
+        serializedVersion: 2
+        x: 2963
+        y: 1612
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38cb307b3d40bdb10800000000000000
+      internalID: 2007203366278773891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_115
+      rect:
+        serializedVersion: 2
+        x: 3041
+        y: 1612
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64fcb5270225e6fe0800000000000000
+      internalID: -1193926551895552186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_116
+      rect:
+        serializedVersion: 2
+        x: 3047
+        y: 1617
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171afb80fa9c8d250800000000000000
+      internalID: 5969743059682828657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_117
+      rect:
+        serializedVersion: 2
+        x: 3099
+        y: 1614
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b74151b2a7287d20800000000000000
+      internalID: 3276412308625115065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_118
+      rect:
+        serializedVersion: 2
+        x: 3105
+        y: 1606
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52dcbe6fa8bcb5dd0800000000000000
+      internalID: -2496177770738234075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_119
+      rect:
+        serializedVersion: 2
+        x: 3120
+        y: 1615
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9667bc64e763750800000000000000
+      internalID: 6284349172568451503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_120
+      rect:
+        serializedVersion: 2
+        x: 3135
+        y: 1617
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611e4935c8526ad50800000000000000
+      internalID: 6748122376289181974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_121
+      rect:
+        serializedVersion: 2
+        x: 3144
+        y: 1607
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4432e2c039008f0800000000000000
+      internalID: -576299071780469554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_122
+      rect:
+        serializedVersion: 2
+        x: 3147
+        y: 1611
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a627902b8031185b0800000000000000
+      internalID: -5367988352781290902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_123
+      rect:
+        serializedVersion: 2
+        x: 3166
+        y: 1617
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1f56935145cca60800000000000000
+      internalID: 7695618313403363795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_124
+      rect:
+        serializedVersion: 2
+        x: 3171
+        y: 1618
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9ce0759b57c6810800000000000000
+      internalID: 1759910993285007835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_125
+      rect:
+        serializedVersion: 2
+        x: 3175
+        y: 1617
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebbe18169e782c60800000000000000
+      internalID: 7793618338279504876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_126
+      rect:
+        serializedVersion: 2
+        x: 3184
+        y: 1611
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1108724bb01492e0800000000000000
+      internalID: -2120051128124571362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_127
+      rect:
+        serializedVersion: 2
+        x: 3193
+        y: 1613
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36911f7a560cb9ff0800000000000000
+      internalID: -28217429805950621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_128
+      rect:
+        serializedVersion: 2
+        x: 3208
+        y: 1611
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0eaa9f6a1d1c4fa0800000000000000
+      internalID: -5815241019463389681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_129
+      rect:
+        serializedVersion: 2
+        x: 3214
+        y: 1614
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4afcb714ba43f65d0800000000000000
+      internalID: -3067174911073333340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_130
+      rect:
+        serializedVersion: 2
+        x: 3218
+        y: 1617
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f974ca0970ac0d0800000000000000
+      internalID: -3401898250577928433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_131
+      rect:
+        serializedVersion: 2
+        x: 3237
+        y: 1616
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a867dd066a800d0800000000000000
+      internalID: -3456329779044251052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_132
+      rect:
+        serializedVersion: 2
+        x: 3279
+        y: 1614
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8032b985baecef1f0800000000000000
+      internalID: -1009142031163120888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_133
+      rect:
+        serializedVersion: 2
+        x: 3290
+        y: 1614
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597a0d8860633bd50800000000000000
+      internalID: 6751799668051584917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_134
+      rect:
+        serializedVersion: 2
+        x: 3298
+        y: 1615
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6929d282396f1eb0800000000000000
+      internalID: -4746959816560662166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_135
+      rect:
+        serializedVersion: 2
+        x: 3325
+        y: 1610
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09afc464ceec01c40800000000000000
+      internalID: 5481108260696947344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_136
+      rect:
+        serializedVersion: 2
+        x: 3330
+        y: 1618
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d77909ad7b27c3f0800000000000000
+      internalID: -880687383420766247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_137
+      rect:
+        serializedVersion: 2
+        x: 3338
+        y: 1614
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55fed03ecb2ba8010800000000000000
+      internalID: 1191961575725854549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_138
+      rect:
+        serializedVersion: 2
+        x: 3339
+        y: 1611
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc3adf9c95dfe9a0800000000000000
+      internalID: -6201503293192389451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_139
+      rect:
+        serializedVersion: 2
+        x: 3364
+        y: 1615
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdebb6fdb3a7e3c0800000000000000
+      internalID: -4330312480409784912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_140
+      rect:
+        serializedVersion: 2
+        x: 3386
+        y: 1611
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84f91aab157e30a0800000000000000
+      internalID: -6899948817406626675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_141
+      rect:
+        serializedVersion: 2
+        x: 3402
+        y: 1611
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fdaf6ed4406a0c00800000000000000
+      internalID: 867611727128145396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_142
+      rect:
+        serializedVersion: 2
+        x: 3409
+        y: 1617
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61ed36cbea0c3db0800000000000000
+      internalID: -4810958294178995859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_143
+      rect:
+        serializedVersion: 2
+        x: 3432
+        y: 1613
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf613c7af63fd2eb0800000000000000
+      internalID: -4742867171669764357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_144
+      rect:
+        serializedVersion: 2
+        x: 3437
+        y: 1610
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c039b656169d550800000000000000
+      internalID: 6186082651394477072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_145
+      rect:
+        serializedVersion: 2
+        x: 3442
+        y: 1614
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20255ee620675f1a0800000000000000
+      internalID: -6776380311486508542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_146
+      rect:
+        serializedVersion: 2
+        x: 3454
+        y: 1615
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8ac8ae45c8594d0800000000000000
+      internalID: -3128440069798713127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_147
+      rect:
+        serializedVersion: 2
+        x: 3472
+        y: 1617
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff0c67a4c9c98180800000000000000
+      internalID: -9112530524547837956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_148
+      rect:
+        serializedVersion: 2
+        x: 3478
+        y: 1612
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2653fd4c6491da80800000000000000
+      internalID: -8443804633457797586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_149
+      rect:
+        serializedVersion: 2
+        x: 3512
+        y: 1614
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e4d6e33b2d93280800000000000000
+      internalID: -9062981107818082804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_150
+      rect:
+        serializedVersion: 2
+        x: 3520
+        y: 1614
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae092b08ac230110800000000000000
+      internalID: 1225872623828274859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_151
+      rect:
+        serializedVersion: 2
+        x: 3531
+        y: 1612
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc8a27c10db1dfb0800000000000000
+      internalID: -4624707526998717242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_152
+      rect:
+        serializedVersion: 2
+        x: 3574
+        y: 1614
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801bcea1e9b921920800000000000000
+      internalID: 2959599008494694664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_153
+      rect:
+        serializedVersion: 2
+        x: 3607
+        y: 1613
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f32c2d074fc83540800000000000000
+      internalID: 4987964491383448562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_154
+      rect:
+        serializedVersion: 2
+        x: 3655
+        y: 1618
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987047d2c38423850800000000000000
+      internalID: 6355221447471007625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_155
+      rect:
+        serializedVersion: 2
+        x: 2985
+        y: 1611
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5a2193cefcfd5e0800000000000000
+      internalID: -1882557505740823081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_156
+      rect:
+        serializedVersion: 2
+        x: 3044
+        y: 1609
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6911992497e7d9bf0800000000000000
+      internalID: -315957339572596330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_157
+      rect:
+        serializedVersion: 2
+        x: 3068
+        y: 1610
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6877f27dac191f40800000000000000
+      internalID: 5699618334697814123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_158
+      rect:
+        serializedVersion: 2
+        x: 3076
+        y: 1609
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1618fb994d0a20e70800000000000000
+      internalID: 9079996633705316705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_159
+      rect:
+        serializedVersion: 2
+        x: 3090
+        y: 1601
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6288a851a792aee20800000000000000
+      internalID: 3380560074619127846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_160
+      rect:
+        serializedVersion: 2
+        x: 3098
+        y: 1609
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a44db97c04f83c0800000000000000
+      internalID: -4355191088586929541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_161
+      rect:
+        serializedVersion: 2
+        x: 3114
+        y: 1609
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4180527b48c5f080800000000000000
+      internalID: -9154190441194684085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_162
+      rect:
+        serializedVersion: 2
+        x: 3125
+        y: 1610
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c291d4a132d513520800000000000000
+      internalID: 2680025658608654636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_163
+      rect:
+        serializedVersion: 2
+        x: 3195
+        y: 1606
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040401ad1e7c440c0800000000000000
+      internalID: -4592325947170996160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_164
+      rect:
+        serializedVersion: 2
+        x: 3227
+        y: 1610
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b7e9964b09b6e50800000000000000
+      internalID: 6803690766613773066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_165
+      rect:
+        serializedVersion: 2
+        x: 3236
+        y: 1607
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d1fb3374fb50e00800000000000000
+      internalID: 1010424003946290569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_166
+      rect:
+        serializedVersion: 2
+        x: 3281
+        y: 1577
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f111e0582ea09a0800000000000000
+      internalID: -6265946870438092934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_167
+      rect:
+        serializedVersion: 2
+        x: 3319
+        y: 1610
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207c6eea0c2b30fa0800000000000000
+      internalID: -5835624151504206078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_168
+      rect:
+        serializedVersion: 2
+        x: 3346
+        y: 1604
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ce62fa2e05f8c70800000000000000
+      internalID: 8975481516904082464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_169
+      rect:
+        serializedVersion: 2
+        x: 3358
+        y: 1609
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce8e75f317879e40800000000000000
+      internalID: 5663143576234528453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_170
+      rect:
+        serializedVersion: 2
+        x: 3369
+        y: 1608
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca83320d8ba7abd60800000000000000
+      internalID: 7906767029986867372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_171
+      rect:
+        serializedVersion: 2
+        x: 3379
+        y: 1604
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0125d241a365130800000000000000
+      internalID: 3555092814189695155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_172
+      rect:
+        serializedVersion: 2
+        x: 3392
+        y: 1606
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aeecf9cefe3a6b70800000000000000
+      internalID: 8892989678227877542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_173
+      rect:
+        serializedVersion: 2
+        x: 3426
+        y: 1611
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12639ddf13f493e40800000000000000
+      internalID: 5636623484761749025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_174
+      rect:
+        serializedVersion: 2
+        x: 3461
+        y: 1606
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aaa0dd3f209b7fe0800000000000000
+      internalID: -1190199143934416223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_175
+      rect:
+        serializedVersion: 2
+        x: 3552
+        y: 1611
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286ed1505708ce390800000000000000
+      internalID: -7787708415545055614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_176
+      rect:
+        serializedVersion: 2
+        x: 3560
+        y: 1606
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684ccf3c046862040800000000000000
+      internalID: 4622529680266544262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: khoi  PARALLAX_177
+      rect:
+        serializedVersion: 2
+        x: 6866
+        y: 195
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc9a4496c8b775f0800000000000000
+      internalID: -758934849157686027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      khoi  PARALLAX_0: -2980001696971457233
+      khoi  PARALLAX_1: -7465537322194762009
+      khoi  PARALLAX_10: 4265429837972478202
+      khoi  PARALLAX_100: 7741569089432046589
+      khoi  PARALLAX_101: -9093125284734635963
+      khoi  PARALLAX_102: 6004063716804844474
+      khoi  PARALLAX_103: 5936308142594185975
+      khoi  PARALLAX_104: -276393945094543073
+      khoi  PARALLAX_105: -3834755669550552731
+      khoi  PARALLAX_106: -2677946672044410123
+      khoi  PARALLAX_107: -974875023951252115
+      khoi  PARALLAX_108: -2301970881831037412
+      khoi  PARALLAX_109: 2958559238428042985
+      khoi  PARALLAX_11: -7313573648395287508
+      khoi  PARALLAX_110: 3019456609473503423
+      khoi  PARALLAX_111: 2384444147237293864
+      khoi  PARALLAX_112: -3895598307667498980
+      khoi  PARALLAX_113: 494087207446828886
+      khoi  PARALLAX_114: 2007203366278773891
+      khoi  PARALLAX_115: -1193926551895552186
+      khoi  PARALLAX_116: 5969743059682828657
+      khoi  PARALLAX_117: 3276412308625115065
+      khoi  PARALLAX_118: -2496177770738234075
+      khoi  PARALLAX_119: 6284349172568451503
+      khoi  PARALLAX_12: -1856512950240139272
+      khoi  PARALLAX_120: 6748122376289181974
+      khoi  PARALLAX_121: -576299071780469554
+      khoi  PARALLAX_122: -5367988352781290902
+      khoi  PARALLAX_123: 7695618313403363795
+      khoi  PARALLAX_124: 1759910993285007835
+      khoi  PARALLAX_125: 7793618338279504876
+      khoi  PARALLAX_126: -2120051128124571362
+      khoi  PARALLAX_127: -28217429805950621
+      khoi  PARALLAX_128: -5815241019463389681
+      khoi  PARALLAX_129: -3067174911073333340
+      khoi  PARALLAX_13: 1998775646429728287
+      khoi  PARALLAX_130: -3401898250577928433
+      khoi  PARALLAX_131: -3456329779044251052
+      khoi  PARALLAX_132: -1009142031163120888
+      khoi  PARALLAX_133: 6751799668051584917
+      khoi  PARALLAX_134: -4746959816560662166
+      khoi  PARALLAX_135: 5481108260696947344
+      khoi  PARALLAX_136: -880687383420766247
+      khoi  PARALLAX_137: 1191961575725854549
+      khoi  PARALLAX_138: -6201503293192389451
+      khoi  PARALLAX_139: -4330312480409784912
+      khoi  PARALLAX_14: -3649332089173930920
+      khoi  PARALLAX_140: -6899948817406626675
+      khoi  PARALLAX_141: 867611727128145396
+      khoi  PARALLAX_142: -4810958294178995859
+      khoi  PARALLAX_143: -4742867171669764357
+      khoi  PARALLAX_144: 6186082651394477072
+      khoi  PARALLAX_145: -6776380311486508542
+      khoi  PARALLAX_146: -3128440069798713127
+      khoi  PARALLAX_147: -9112530524547837956
+      khoi  PARALLAX_148: -8443804633457797586
+      khoi  PARALLAX_149: -9062981107818082804
+      khoi  PARALLAX_15: 8072628804512762667
+      khoi  PARALLAX_150: 1225872623828274859
+      khoi  PARALLAX_151: -4624707526998717242
+      khoi  PARALLAX_152: 2959599008494694664
+      khoi  PARALLAX_153: 4987964491383448562
+      khoi  PARALLAX_154: 6355221447471007625
+      khoi  PARALLAX_155: -1882557505740823081
+      khoi  PARALLAX_156: -315957339572596330
+      khoi  PARALLAX_157: 5699618334697814123
+      khoi  PARALLAX_158: 9079996633705316705
+      khoi  PARALLAX_159: 3380560074619127846
+      khoi  PARALLAX_16: -697096812594908294
+      khoi  PARALLAX_160: -4355191088586929541
+      khoi  PARALLAX_161: -9154190441194684085
+      khoi  PARALLAX_162: 2680025658608654636
+      khoi  PARALLAX_163: -4592325947170996160
+      khoi  PARALLAX_164: 6803690766613773066
+      khoi  PARALLAX_165: 1010424003946290569
+      khoi  PARALLAX_166: -6265946870438092934
+      khoi  PARALLAX_167: -5835624151504206078
+      khoi  PARALLAX_168: 8975481516904082464
+      khoi  PARALLAX_169: 5663143576234528453
+      khoi  PARALLAX_17: -2435060061894431838
+      khoi  PARALLAX_170: 7906767029986867372
+      khoi  PARALLAX_171: 3555092814189695155
+      khoi  PARALLAX_172: 8892989678227877542
+      khoi  PARALLAX_173: 5636623484761749025
+      khoi  PARALLAX_174: -1190199143934416223
+      khoi  PARALLAX_175: -7787708415545055614
+      khoi  PARALLAX_176: 4622529680266544262
+      khoi  PARALLAX_177: -758934849157686027
+      khoi  PARALLAX_18: 6354925341642967002
+      khoi  PARALLAX_19: -1271378679782088168
+      khoi  PARALLAX_2: -1833098519341736639
+      khoi  PARALLAX_20: -7726458912385700633
+      khoi  PARALLAX_21: 112895939367563525
+      khoi  PARALLAX_22: 2766989763910113293
+      khoi  PARALLAX_23: -2123017267881282189
+      khoi  PARALLAX_24: -3680263663809154201
+      khoi  PARALLAX_25: -1365260244870553774
+      khoi  PARALLAX_26: -7377106817455102864
+      khoi  PARALLAX_27: 6095022157776338731
+      khoi  PARALLAX_28: 2624973332115260315
+      khoi  PARALLAX_29: -6465364160074439883
+      khoi  PARALLAX_3: -9179044973568295222
+      khoi  PARALLAX_30: -1466796168198486165
+      khoi  PARALLAX_31: 5867591966861063129
+      khoi  PARALLAX_32: -4741733880729684532
+      khoi  PARALLAX_33: 1591853999726667102
+      khoi  PARALLAX_34: 2669265799909734423
+      khoi  PARALLAX_35: 9184879833413478973
+      khoi  PARALLAX_36: 6437239681582431676
+      khoi  PARALLAX_37: -6283994868826451755
+      khoi  PARALLAX_38: -5580996376850851137
+      khoi  PARALLAX_39: 724075749911387952
+      khoi  PARALLAX_4: -533192250615516053
+      khoi  PARALLAX_40: -7106768904663530102
+      khoi  PARALLAX_41: -2655758819607097920
+      khoi  PARALLAX_42: 6940423812758133324
+      khoi  PARALLAX_43: -7324189527665772002
+      khoi  PARALLAX_44: 1554950807178842695
+      khoi  PARALLAX_45: 2326472260282532706
+      khoi  PARALLAX_46: 3283478608340849714
+      khoi  PARALLAX_47: 7177321786840265070
+      khoi  PARALLAX_48: -6708844723643448496
+      khoi  PARALLAX_49: -4914669072973123358
+      khoi  PARALLAX_5: 6358169995524143484
+      khoi  PARALLAX_50: -5565508213160108798
+      khoi  PARALLAX_51: 2942479678632644197
+      khoi  PARALLAX_52: 5627254169530936057
+      khoi  PARALLAX_53: 6113340140247980864
+      khoi  PARALLAX_54: 6748566988466430662
+      khoi  PARALLAX_55: 8776517810403916727
+      khoi  PARALLAX_56: 6462289499791351376
+      khoi  PARALLAX_57: -4129536813165201057
+      khoi  PARALLAX_58: 6371831558032958562
+      khoi  PARALLAX_59: -7529061283761573818
+      khoi  PARALLAX_6: -3184177137291087360
+      khoi  PARALLAX_60: 7904755685345466785
+      khoi  PARALLAX_61: -8757122078238643083
+      khoi  PARALLAX_62: -2211538007531037419
+      khoi  PARALLAX_63: 3155978152383565040
+      khoi  PARALLAX_64: 7140483470923997695
+      khoi  PARALLAX_65: -6805353779042003490
+      khoi  PARALLAX_66: 975183338995648759
+      khoi  PARALLAX_67: -2014828192350064013
+      khoi  PARALLAX_68: -5644979081087160166
+      khoi  PARALLAX_69: 7741218758974983079
+      khoi  PARALLAX_7: 4722335139492751622
+      khoi  PARALLAX_70: 4061819818664056891
+      khoi  PARALLAX_71: -5992060674977162980
+      khoi  PARALLAX_72: 7430775837537293020
+      khoi  PARALLAX_73: 1785700036538784748
+      khoi  PARALLAX_74: 2316831777744349452
+      khoi  PARALLAX_75: 6058953982668931249
+      khoi  PARALLAX_76: -2126790839726420550
+      khoi  PARALLAX_77: 2304622413411408332
+      khoi  PARALLAX_78: 8363922086768171266
+      khoi  PARALLAX_79: 2551066337516339388
+      khoi  PARALLAX_8: -7540370624955877040
+      khoi  PARALLAX_80: -6016459174095267940
+      khoi  PARALLAX_81: -6170799273398812709
+      khoi  PARALLAX_82: 8117909666514815570
+      khoi  PARALLAX_83: -3060992042856224639
+      khoi  PARALLAX_84: 4116818062279773163
+      khoi  PARALLAX_85: -3837346227247394837
+      khoi  PARALLAX_86: -1013696676345750673
+      khoi  PARALLAX_87: 7708196583214806343
+      khoi  PARALLAX_88: 4829014526460666304
+      khoi  PARALLAX_89: -7895734590496789221
+      khoi  PARALLAX_9: -9019433317524655454
+      khoi  PARALLAX_90: -4527100062569422818
+      khoi  PARALLAX_91: 2289492635466006057
+      khoi  PARALLAX_92: -1743139474780968430
+      khoi  PARALLAX_93: 5808754130962120679
+      khoi  PARALLAX_94: -6219826579519803944
+      khoi  PARALLAX_95: -435248970202124836
+      khoi  PARALLAX_96: -4172014674700076792
+      khoi  PARALLAX_97: 3494536832858143274
+      khoi  PARALLAX_98: -7811477550935472631
+      khoi  PARALLAX_99: 7523211748540280562
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

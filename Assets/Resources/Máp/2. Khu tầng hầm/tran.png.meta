@@ -1,0 +1,3913 @@
+fileFormatVersion: 2
+guid: 00efcad8c93cf5440a1ad6641db3feb6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5169724575546312084
+    second: tran_0
+  - first:
+      213: 7032308705801401432
+    second: tran_1
+  - first:
+      213: -5657792450702909079
+    second: tran_2
+  - first:
+      213: -8016418115298449958
+    second: tran_3
+  - first:
+      213: -8870396811772880345
+    second: tran_4
+  - first:
+      213: 6416004420843695682
+    second: tran_5
+  - first:
+      213: -4404885875021778793
+    second: tran_6
+  - first:
+      213: -8254858573392631044
+    second: tran_7
+  - first:
+      213: -9155039502236527243
+    second: tran_8
+  - first:
+      213: -6599054871303749148
+    second: tran_9
+  - first:
+      213: -1645898734352967090
+    second: tran_10
+  - first:
+      213: -2720952931529850970
+    second: tran_11
+  - first:
+      213: -3672563521314798959
+    second: tran_12
+  - first:
+      213: -7734315554619668861
+    second: tran_13
+  - first:
+      213: -1577450073364402044
+    second: tran_14
+  - first:
+      213: 7275553690447092357
+    second: tran_15
+  - first:
+      213: 1914748206679508651
+    second: tran_16
+  - first:
+      213: 5176118201972542570
+    second: tran_17
+  - first:
+      213: -4512406012568570147
+    second: tran_18
+  - first:
+      213: -7617562013610122044
+    second: tran_19
+  - first:
+      213: -6027002749194217048
+    second: tran_20
+  - first:
+      213: -1579157427503230010
+    second: tran_21
+  - first:
+      213: 5877586070059372386
+    second: tran_22
+  - first:
+      213: -7034485410399456929
+    second: tran_23
+  - first:
+      213: 6737907604612744254
+    second: tran_24
+  - first:
+      213: 6591509643319679956
+    second: tran_25
+  - first:
+      213: -4242853250012891048
+    second: tran_26
+  - first:
+      213: 6727919605087945650
+    second: tran_27
+  - first:
+      213: -43726916054228969
+    second: tran_28
+  - first:
+      213: -7648595832836442231
+    second: tran_29
+  - first:
+      213: 6928426626391845458
+    second: tran_30
+  - first:
+      213: -3201686001470109567
+    second: tran_31
+  - first:
+      213: -7727962609131562464
+    second: tran_32
+  - first:
+      213: -5132173297536886583
+    second: tran_33
+  - first:
+      213: -6241315029220277261
+    second: tran_34
+  - first:
+      213: -5369770719020009045
+    second: tran_35
+  - first:
+      213: -4339508202074958773
+    second: tran_36
+  - first:
+      213: 6881398908375043881
+    second: tran_37
+  - first:
+      213: 2947796855726220830
+    second: tran_38
+  - first:
+      213: 177386930278376343
+    second: tran_39
+  - first:
+      213: -2841973249371978017
+    second: tran_40
+  - first:
+      213: 6415507401448164924
+    second: tran_41
+  - first:
+      213: -2629475342117285842
+    second: tran_42
+  - first:
+      213: -5447648937602376378
+    second: tran_43
+  - first:
+      213: -7187409503944513542
+    second: tran_44
+  - first:
+      213: 7508662094496515286
+    second: tran_45
+  - first:
+      213: -3691828488537367435
+    second: tran_46
+  - first:
+      213: 5053353187442892166
+    second: tran_47
+  - first:
+      213: -7367760853140703875
+    second: tran_48
+  - first:
+      213: -6610370902807122028
+    second: tran_49
+  - first:
+      213: 8277251075244130054
+    second: tran_50
+  - first:
+      213: -302652302836694130
+    second: tran_51
+  - first:
+      213: -5249822995817847710
+    second: tran_52
+  - first:
+      213: 3682596188607142886
+    second: tran_53
+  - first:
+      213: -1451703749467487764
+    second: tran_54
+  - first:
+      213: 8821572578049411835
+    second: tran_55
+  - first:
+      213: 8186881510614783167
+    second: tran_56
+  - first:
+      213: -4057923384010360911
+    second: tran_57
+  - first:
+      213: -7735174546803995756
+    second: tran_58
+  - first:
+      213: -8141957300345072671
+    second: tran_59
+  - first:
+      213: -3731573320237657196
+    second: tran_60
+  - first:
+      213: -2068894834806528425
+    second: tran_61
+  - first:
+      213: -8404713991517896632
+    second: tran_62
+  - first:
+      213: -4463327744215956894
+    second: tran_63
+  - first:
+      213: 5180366275042494642
+    second: tran_64
+  - first:
+      213: -8334404380905396027
+    second: tran_65
+  - first:
+      213: 9085958648265652360
+    second: tran_66
+  - first:
+      213: 5069412102299696701
+    second: tran_67
+  - first:
+      213: -2234891149971357763
+    second: tran_68
+  - first:
+      213: -6686362617276911817
+    second: tran_69
+  - first:
+      213: 8845116632770903039
+    second: tran_70
+  - first:
+      213: -8068136240861465212
+    second: tran_71
+  - first:
+      213: 2398305006056489427
+    second: tran_72
+  - first:
+      213: 7845095310179861071
+    second: tran_73
+  - first:
+      213: -4145060257830552218
+    second: tran_74
+  - first:
+      213: 4155510911862122405
+    second: tran_75
+  - first:
+      213: -2800885470024302441
+    second: tran_76
+  - first:
+      213: 3370919679332187224
+    second: tran_77
+  - first:
+      213: 8062536740673478312
+    second: tran_78
+  - first:
+      213: -5883746464142828243
+    second: tran_79
+  - first:
+      213: -8337531860510248586
+    second: tran_80
+  - first:
+      213: -967224265972088335
+    second: tran_81
+  - first:
+      213: -4398750295068512773
+    second: tran_82
+  - first:
+      213: -4101191641186092648
+    second: tran_83
+  - first:
+      213: 8394262020664322757
+    second: tran_84
+  - first:
+      213: 5055239988468800838
+    second: tran_85
+  - first:
+      213: -3338961643634022426
+    second: tran_86
+  - first:
+      213: 343873337332245021
+    second: tran_87
+  - first:
+      213: 5062892304209187420
+    second: tran_88
+  - first:
+      213: 6106818093236268680
+    second: tran_89
+  - first:
+      213: 3943954662663496965
+    second: tran_90
+  - first:
+      213: 4622664562555526747
+    second: tran_91
+  - first:
+      213: -499861916644111804
+    second: tran_92
+  - first:
+      213: -5097414473144881600
+    second: tran_93
+  - first:
+      213: 6983977002957417026
+    second: tran_94
+  - first:
+      213: 7482731434582222434
+    second: tran_95
+  - first:
+      213: -6397418655328540813
+    second: tran_96
+  - first:
+      213: 5966370007004714163
+    second: tran_97
+  - first:
+      213: 9032983687028117036
+    second: tran_98
+  - first:
+      213: 1034901191884291831
+    second: tran_99
+  - first:
+      213: 4425939125259879679
+    second: tran_100
+  - first:
+      213: 7714505944965404208
+    second: tran_101
+  - first:
+      213: 1859804272799493312
+    second: tran_102
+  - first:
+      213: 1253926849901490065
+    second: tran_103
+  - first:
+      213: 6032072464193898339
+    second: tran_104
+  - first:
+      213: -2264160542673495498
+    second: tran_105
+  - first:
+      213: 384577717589771386
+    second: tran_106
+  - first:
+      213: -5225717438496314219
+    second: tran_107
+  - first:
+      213: -3522166460823021175
+    second: tran_108
+  - first:
+      213: -1576922655534625760
+    second: tran_109
+  - first:
+      213: -2870775451334516233
+    second: tran_110
+  - first:
+      213: -4783435953341608911
+    second: tran_111
+  - first:
+      213: -71992740774162986
+    second: tran_112
+  - first:
+      213: -5386437636782466137
+    second: tran_113
+  - first:
+      213: 561765788029588061
+    second: tran_114
+  - first:
+      213: -5992051716397042570
+    second: tran_115
+  - first:
+      213: 478022123910697857
+    second: tran_116
+  - first:
+      213: 1276562659447155530
+    second: tran_117
+  - first:
+      213: -7413770238364889284
+    second: tran_118
+  - first:
+      213: 7022690002263609617
+    second: tran_119
+  - first:
+      213: 9124131650042691452
+    second: tran_120
+  - first:
+      213: 1785985162599226745
+    second: tran_121
+  - first:
+      213: -5143412746774054315
+    second: tran_122
+  - first:
+      213: 8989077743859145740
+    second: tran_123
+  - first:
+      213: -5162813801662860863
+    second: tran_124
+  - first:
+      213: -7324246738719703694
+    second: tran_125
+  - first:
+      213: -5867742778279787871
+    second: tran_126
+  - first:
+      213: -2866694156256805113
+    second: tran_127
+  - first:
+      213: 936277384730080304
+    second: tran_128
+  - first:
+      213: -4391633847974031028
+    second: tran_129
+  - first:
+      213: -6010746516384327512
+    second: tran_130
+  - first:
+      213: -6965747526043874305
+    second: tran_131
+  - first:
+      213: -1324373724714331370
+    second: tran_132
+  - first:
+      213: -5846947001484661845
+    second: tran_133
+  - first:
+      213: 5299572711971055854
+    second: tran_134
+  - first:
+      213: -8677499428407225324
+    second: tran_135
+  - first:
+      213: -7081165490687512531
+    second: tran_136
+  - first:
+      213: 4537256981792146633
+    second: tran_137
+  - first:
+      213: -6185366182647279103
+    second: tran_138
+  - first:
+      213: 7007490434795437870
+    second: tran_139
+  - first:
+      213: 8401200531909289146
+    second: tran_140
+  - first:
+      213: 6197193999584777
+    second: tran_141
+  - first:
+      213: -128178093528831096
+    second: tran_142
+  - first:
+      213: -797374269885694684
+    second: tran_143
+  - first:
+      213: -2032729180372830176
+    second: tran_144
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tran_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 5484
+        height: 1015
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4958b007c1d8eb740800000000000000
+      internalID: 5169724575546312084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_1
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 136
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854fd285287c79160800000000000000
+      internalID: 7032308705801401432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_2
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 118
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96167fa0ebb7b71b0800000000000000
+      internalID: -5657792450702909079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_3
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 97
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad521aa6236ffb090800000000000000
+      internalID: -8016418115298449958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_4
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 109
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a1589d81506e480800000000000000
+      internalID: -8870396811772880345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_5
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 121
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e69bdf60a3a0950800000000000000
+      internalID: 6416004420843695682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_6
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 133
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790f03f72a3bed2c0800000000000000
+      internalID: -4404885875021778793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_7
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 100
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa28d51dd9d07d80800000000000000
+      internalID: -8254858573392631044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_8
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 124
+        width: 8
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575d5840414c2f080800000000000000
+      internalID: -9155039502236527243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_9
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 136
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e101aece827b64a0800000000000000
+      internalID: -6599054871303749148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_10
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 115
+        width: 8
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a50aa42d79829e0800000000000000
+      internalID: -1645898734352967090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_11
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 127
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6affa9999bb3d3ad0800000000000000
+      internalID: -2720952931529850970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_12
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 100
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19249f87fee680dc0800000000000000
+      internalID: -3672563521314798959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_13
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 74
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386cd123bf03aa490800000000000000
+      internalID: -7734315554619668861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_14
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 118
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48073361485cb1ae0800000000000000
+      internalID: -1577450073364402044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_15
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 85
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a916fa885f7f460800000000000000
+      internalID: 7275553690447092357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_16
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 94
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6c275695d829a10800000000000000
+      internalID: 1914748206679508651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_17
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 133
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cc108941445d740800000000000000
+      internalID: 5176118201972542570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_18
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 121
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6738aa3a6b061c0800000000000000
+      internalID: -4512406012568570147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_19
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 136
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4624c45bbf84690800000000000000
+      internalID: -7617562013610122044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_20
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 118
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9d9f99ee8cb5ca0800000000000000
+      internalID: -6027002749194217048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_21
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 97
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c31049bfa4b51ae0800000000000000
+      internalID: -1579157427503230010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_22
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 109
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f4ca2d361619150800000000000000
+      internalID: 5877586070059372386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_23
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 121
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51f87f1acc706e90800000000000000
+      internalID: -7034485410399456929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_24
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 133
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e348856744bd18d50800000000000000
+      internalID: 6737907604612744254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_25
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 100
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db91a7e81fb97b50800000000000000
+      internalID: 6591509643319679956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_26
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 124
+        width: 8
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858beded27b5e15c0800000000000000
+      internalID: -4242853250012891048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_27
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 136
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b347aa1c3f5e5d50800000000000000
+      internalID: 6727919605087945650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_28
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 115
+        width: 8
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710e67df996a46ff0800000000000000
+      internalID: -43726916054228969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_29
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 127
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98730413d9abad590800000000000000
+      internalID: -7648595832836442231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_30
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 100
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25aa17eee47b62060800000000000000
+      internalID: 6928426626391845458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_31
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 74
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18888008b835193d0800000000000000
+      internalID: -3201686001470109567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_32
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 118
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a563593f2c0c490800000000000000
+      internalID: -7727962609131562464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_33
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 85
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8919ac39bd6c8b0800000000000000
+      internalID: -5132173297536886583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_34
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 94
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3c4008c056269a0800000000000000
+      internalID: -6241315029220277261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_35
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 133
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9b4873bfdba75b0800000000000000
+      internalID: -5369770719020009045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_36
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 121
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b449d6b2848f6c3c0800000000000000
+      internalID: -4339508202074958773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_37
+      rect:
+        serializedVersion: 2
+        x: 2088
+        y: 136
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f847319d3af7f50800000000000000
+      internalID: 6881398908375043881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_38
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 118
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1623974f9da8e820800000000000000
+      internalID: 2947796855726220830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_39
+      rect:
+        serializedVersion: 2
+        x: 2136
+        y: 97
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7932a072974367200800000000000000
+      internalID: 177386930278376343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_40
+      rect:
+        serializedVersion: 2
+        x: 2148
+        y: 109
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6450a13684f88d0800000000000000
+      internalID: -2841973249371978017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_41
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 121
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e0535adf5780950800000000000000
+      internalID: 6415507401448164924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_42
+      rect:
+        serializedVersion: 2
+        x: 2156
+        y: 133
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20537f9b1a328bd0800000000000000
+      internalID: -2629475342117285842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_43
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 100
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d1d2577201664b0800000000000000
+      internalID: -5447648937602376378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_44
+      rect:
+        serializedVersion: 2
+        x: 2162
+        y: 124
+        width: 8
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7ee1ef221314c90800000000000000
+      internalID: -7187409503944513542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_45
+      rect:
+        serializedVersion: 2
+        x: 2169
+        y: 136
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4c7e07460243860800000000000000
+      internalID: 7508662094496515286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_46
+      rect:
+        serializedVersion: 2
+        x: 2171
+        y: 115
+        width: 8
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c1011cc8df3ccc0800000000000000
+      internalID: -3691828488537367435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_47
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 127
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d1f1e33fd112640800000000000000
+      internalID: 5053353187442892166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_48
+      rect:
+        serializedVersion: 2
+        x: 2179
+        y: 100
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75f4864a8470c990800000000000000
+      internalID: -7367760853140703875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_49
+      rect:
+        serializedVersion: 2
+        x: 2191
+        y: 74
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f6a98efae3344a0800000000000000
+      internalID: -6610370902807122028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_50
+      rect:
+        serializedVersion: 2
+        x: 2193
+        y: 118
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f75a88ff3bed270800000000000000
+      internalID: 8277251075244130054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_51
+      rect:
+        serializedVersion: 2
+        x: 2204
+        y: 85
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8307f68553cccbf0800000000000000
+      internalID: -302652302836694130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_52
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 94
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264a990dcc1e427b0800000000000000
+      internalID: -5249822995817847710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_53
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 133
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebd229e8b53b1330800000000000000
+      internalID: 3682596188607142886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_54
+      rect:
+        serializedVersion: 2
+        x: 2246
+        y: 121
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce143ed91238adbe0800000000000000
+      internalID: -1451703749467487764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_55
+      rect:
+        serializedVersion: 2
+        x: 2367
+        y: 136
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa46f265858c6a70800000000000000
+      internalID: 8821572578049411835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_56
+      rect:
+        serializedVersion: 2
+        x: 2401
+        y: 118
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb45862ab55ad9170800000000000000
+      internalID: 8186881510614783167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_57
+      rect:
+        serializedVersion: 2
+        x: 2415
+        y: 97
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7bf4a9e2c5fa7c0800000000000000
+      internalID: -4057923384010360911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_58
+      rect:
+        serializedVersion: 2
+        x: 2427
+        y: 109
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bca1e7bb327a490800000000000000
+      internalID: -7735174546803995756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_59
+      rect:
+        serializedVersion: 2
+        x: 2430
+        y: 121
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3988829f4f10f80800000000000000
+      internalID: -8141957300345072671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_60
+      rect:
+        serializedVersion: 2
+        x: 2435
+        y: 133
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493d8e106d9c63cc0800000000000000
+      internalID: -3731573320237657196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_61
+      rect:
+        serializedVersion: 2
+        x: 2439
+        y: 100
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75667b5fb1fc943e0800000000000000
+      internalID: -2068894834806528425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_62
+      rect:
+        serializedVersion: 2
+        x: 2441
+        y: 124
+        width: 8
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84002d0a7257c5b80800000000000000
+      internalID: -8404713991517896632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_63
+      rect:
+        serializedVersion: 2
+        x: 2448
+        y: 136
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262ccd970131f02c0800000000000000
+      internalID: -4463327744215956894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_64
+      rect:
+        serializedVersion: 2
+        x: 2450
+        y: 115
+        width: 8
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8425e2eab54e740800000000000000
+      internalID: 5180366275042494642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_65
+      rect:
+        serializedVersion: 2
+        x: 2455
+        y: 127
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8aca58f5f365c80800000000000000
+      internalID: -8334404380905396027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_66
+      rect:
+        serializedVersion: 2
+        x: 2458
+        y: 100
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88833c9404fc71e70800000000000000
+      internalID: 9085958648265652360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_67
+      rect:
+        serializedVersion: 2
+        x: 2470
+        y: 74
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3eb3a9b27b2a5640800000000000000
+      internalID: 5069412102299696701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_68
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 118
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbffa4e07521cf0e0800000000000000
+      internalID: -2234891149971357763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_69
+      rect:
+        serializedVersion: 2
+        x: 2483
+        y: 85
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f22cd10a44533a0800000000000000
+      internalID: -6686362617276911817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_70
+      rect:
+        serializedVersion: 2
+        x: 2493
+        y: 94
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb753dc6ba20ca70800000000000000
+      internalID: 8845116632770903039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_71
+      rect:
+        serializedVersion: 2
+        x: 2518
+        y: 133
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4853ff3f5d8380090800000000000000
+      internalID: -8068136240861465212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_72
+      rect:
+        serializedVersion: 2
+        x: 2525
+        y: 121
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1c90d32bd784120800000000000000
+      internalID: 2398305006056489427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_73
+      rect:
+        serializedVersion: 2
+        x: 3218
+        y: 136
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f428a589e906fdc60800000000000000
+      internalID: 7845095310179861071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_74
+      rect:
+        serializedVersion: 2
+        x: 3252
+        y: 118
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66dbb6f28a9c976c0800000000000000
+      internalID: -4145060257830552218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_75
+      rect:
+        serializedVersion: 2
+        x: 3266
+        y: 97
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a72dc158275ba930800000000000000
+      internalID: 4155510911862122405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_76
+      rect:
+        serializedVersion: 2
+        x: 3278
+        y: 109
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79006a631814129d0800000000000000
+      internalID: -2800885470024302441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_77
+      rect:
+        serializedVersion: 2
+        x: 3281
+        y: 121
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85cf7f4a699e7ce20800000000000000
+      internalID: 3370919679332187224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_78
+      rect:
+        serializedVersion: 2
+        x: 3286
+        y: 133
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aed060d272e3ef60800000000000000
+      internalID: 8062536740673478312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_79
+      rect:
+        serializedVersion: 2
+        x: 3290
+        y: 100
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d5e48a3cbb85ea0800000000000000
+      internalID: -5883746464142828243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_80
+      rect:
+        serializedVersion: 2
+        x: 3292
+        y: 124
+        width: 8
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671f8ce62f22b4c80800000000000000
+      internalID: -8337531860510248586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_81
+      rect:
+        serializedVersion: 2
+        x: 3299
+        y: 136
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1889897aab392f0800000000000000
+      internalID: -967224265972088335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_82
+      rect:
+        serializedVersion: 2
+        x: 3301
+        y: 115
+        width: 8
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfdebc689ef74f2c0800000000000000
+      internalID: -4398750295068512773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_83
+      rect:
+        serializedVersion: 2
+        x: 3306
+        y: 127
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8993d4f6ee3a517c0800000000000000
+      internalID: -4101191641186092648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_84
+      rect:
+        serializedVersion: 2
+        x: 3309
+        y: 100
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5caef3545d86e7470800000000000000
+      internalID: 8394262020664322757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_85
+      rect:
+        serializedVersion: 2
+        x: 3321
+        y: 74
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d58075cf1d72640800000000000000
+      internalID: 5055239988468800838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_86
+      rect:
+        serializedVersion: 2
+        x: 3323
+        y: 118
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e72a806310a9a1d0800000000000000
+      internalID: -3338961643634022426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_87
+      rect:
+        serializedVersion: 2
+        x: 3334
+        y: 85
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12aa677afea5c400800000000000000
+      internalID: 343873337332245021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_88
+      rect:
+        serializedVersion: 2
+        x: 3344
+        y: 94
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c529270f9b1034640800000000000000
+      internalID: 5062892304209187420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_89
+      rect:
+        serializedVersion: 2
+        x: 3369
+        y: 133
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ea64353b6cfb450800000000000000
+      internalID: 6106818093236268680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_90
+      rect:
+        serializedVersion: 2
+        x: 3376
+        y: 121
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505ad46aeddbbb630800000000000000
+      internalID: 3943954662663496965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_91
+      rect:
+        serializedVersion: 2
+        x: 3536
+        y: 136
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e98ee7de0072040800000000000000
+      internalID: 4622664562555526747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_92
+      rect:
+        serializedVersion: 2
+        x: 3570
+        y: 118
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a8ea53c322019f0800000000000000
+      internalID: -499861916644111804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_93
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 97
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ea34f3b885249b0800000000000000
+      internalID: -5097414473144881600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_94
+      rect:
+        serializedVersion: 2
+        x: 3596
+        y: 109
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a26ccd4121ce060800000000000000
+      internalID: 6983977002957417026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_95
+      rect:
+        serializedVersion: 2
+        x: 3599
+        y: 121
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2662ce3389008d760800000000000000
+      internalID: 7482731434582222434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_96
+      rect:
+        serializedVersion: 2
+        x: 3604
+        y: 133
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3776fa1c0adc737a0800000000000000
+      internalID: -6397418655328540813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_97
+      rect:
+        serializedVersion: 2
+        x: 3608
+        y: 100
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b49f0209edccc250800000000000000
+      internalID: 5966370007004714163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_98
+      rect:
+        serializedVersion: 2
+        x: 3610
+        y: 124
+        width: 8
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e8537fdca9b5d70800000000000000
+      internalID: 9032983687028117036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_99
+      rect:
+        serializedVersion: 2
+        x: 3617
+        y: 136
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe34ef9625bc5e00800000000000000
+      internalID: 1034901191884291831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_100
+      rect:
+        serializedVersion: 2
+        x: 3619
+        y: 115
+        width: 8
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff44e9e4f281c6d30800000000000000
+      internalID: 4425939125259879679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_101
+      rect:
+        serializedVersion: 2
+        x: 3624
+        y: 127
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0365d43a84e6f0b60800000000000000
+      internalID: 7714505944965404208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_102
+      rect:
+        serializedVersion: 2
+        x: 3627
+        y: 100
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cca7f7e12a5fc910800000000000000
+      internalID: 1859804272799493312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_103
+      rect:
+        serializedVersion: 2
+        x: 3639
+        y: 74
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19fe3be83d7d66110800000000000000
+      internalID: 1253926849901490065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_104
+      rect:
+        serializedVersion: 2
+        x: 3641
+        y: 118
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36741b762f936b350800000000000000
+      internalID: 6032072464193898339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_105
+      rect:
+        serializedVersion: 2
+        x: 3652
+        y: 85
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a9d738bf51490e0800000000000000
+      internalID: -2264160542673495498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_106
+      rect:
+        serializedVersion: 2
+        x: 3662
+        y: 94
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a740875856b465500800000000000000
+      internalID: 384577717589771386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_107
+      rect:
+        serializedVersion: 2
+        x: 3687
+        y: 133
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59cecdd3da58a77b0800000000000000
+      internalID: -5225717438496314219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_108
+      rect:
+        serializedVersion: 2
+        x: 3694
+        y: 121
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98959ded340ce1fc0800000000000000
+      internalID: -3522166460823021175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_109
+      rect:
+        serializedVersion: 2
+        x: 4226
+        y: 136
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02cc79e1335ad1ae0800000000000000
+      internalID: -1576922655534625760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_110
+      rect:
+        serializedVersion: 2
+        x: 4260
+        y: 118
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f16b41efe4f828d0800000000000000
+      internalID: -2870775451334516233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_111
+      rect:
+        serializedVersion: 2
+        x: 4274
+        y: 97
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ccd3b1852dd9db0800000000000000
+      internalID: -4783435953341608911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_112
+      rect:
+        serializedVersion: 2
+        x: 4286
+        y: 109
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddcfb3dbfa300ff0800000000000000
+      internalID: -71992740774162986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_113
+      rect:
+        serializedVersion: 2
+        x: 4289
+        y: 121
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab59c602878f35b0800000000000000
+      internalID: -5386437636782466137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_114
+      rect:
+        serializedVersion: 2
+        x: 4294
+        y: 133
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d529872020bcbc700800000000000000
+      internalID: 561765788029588061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_115
+      rect:
+        serializedVersion: 2
+        x: 4298
+        y: 100
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674726016b4f7dca0800000000000000
+      internalID: -5992051716397042570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_116
+      rect:
+        serializedVersion: 2
+        x: 4300
+        y: 124
+        width: 8
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183997ac69642a600800000000000000
+      internalID: 478022123910697857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_117
+      rect:
+        serializedVersion: 2
+        x: 4307
+        y: 136
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b20e9a9f247b110800000000000000
+      internalID: 1276562659447155530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_118
+      rect:
+        serializedVersion: 2
+        x: 4309
+        y: 115
+        width: 8
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fc5ef7f3ffc1990800000000000000
+      internalID: -7413770238364889284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_119
+      rect:
+        serializedVersion: 2
+        x: 4314
+        y: 127
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1111c98695b957160800000000000000
+      internalID: 7022690002263609617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_120
+      rect:
+        serializedVersion: 2
+        x: 4317
+        y: 100
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f71bcd46d6f9e70800000000000000
+      internalID: 9124131650042691452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_121
+      rect:
+        serializedVersion: 2
+        x: 4329
+        y: 74
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d58d6fa0819c810800000000000000
+      internalID: 1785985162599226745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_122
+      rect:
+        serializedVersion: 2
+        x: 4331
+        y: 118
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55af0579b5dee98b0800000000000000
+      internalID: -5143412746774054315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_123
+      rect:
+        serializedVersion: 2
+        x: 4342
+        y: 85
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c1815f49e9fbc70800000000000000
+      internalID: 8989077743859145740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_124
+      rect:
+        serializedVersion: 2
+        x: 4352
+        y: 94
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1b66e73300a58b0800000000000000
+      internalID: -5162813801662860863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_125
+      rect:
+        serializedVersion: 2
+        x: 4377
+        y: 133
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d7c4b856c0b5a90800000000000000
+      internalID: -7324246738719703694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_126
+      rect:
+        serializedVersion: 2
+        x: 4384
+        y: 121
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a205432807919ea0800000000000000
+      internalID: -5867742778279787871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_127
+      rect:
+        serializedVersion: 2
+        x: 4511
+        y: 136
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70fff907ad47738d0800000000000000
+      internalID: -2866694156256805113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_128
+      rect:
+        serializedVersion: 2
+        x: 4545
+        y: 118
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034711022535efc00800000000000000
+      internalID: 936277384730080304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_129
+      rect:
+        serializedVersion: 2
+        x: 4559
+        y: 97
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c411deb7848cd03c0800000000000000
+      internalID: -4391633847974031028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_130
+      rect:
+        serializedVersion: 2
+        x: 4571
+        y: 109
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8deffb3e9859ca0800000000000000
+      internalID: -6010746516384327512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_131
+      rect:
+        serializedVersion: 2
+        x: 4574
+        y: 121
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb491bf781b45f90800000000000000
+      internalID: -6965747526043874305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_132
+      rect:
+        serializedVersion: 2
+        x: 4579
+        y: 133
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6139a8c3d11ee9de0800000000000000
+      internalID: -1324373724714331370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_133
+      rect:
+        serializedVersion: 2
+        x: 4583
+        y: 100
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baba8fb3ea87bdea0800000000000000
+      internalID: -5846947001484661845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_134
+      rect:
+        serializedVersion: 2
+        x: 4585
+        y: 124
+        width: 8
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8636e9d4ddb8940800000000000000
+      internalID: 5299572711971055854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_135
+      rect:
+        serializedVersion: 2
+        x: 4592
+        y: 136
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414d127ce34539780800000000000000
+      internalID: -8677499428407225324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_136
+      rect:
+        serializedVersion: 2
+        x: 4594
+        y: 115
+        width: 8
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20f0dbf085aabd90800000000000000
+      internalID: -7081165490687512531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_137
+      rect:
+        serializedVersion: 2
+        x: 4599
+        y: 127
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4c16e7f2397fe30800000000000000
+      internalID: 4537256981792146633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_138
+      rect:
+        serializedVersion: 2
+        x: 4602
+        y: 100
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10258957a3a292aa0800000000000000
+      internalID: -6185366182647279103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_139
+      rect:
+        serializedVersion: 2
+        x: 4614
+        y: 74
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ffde45c6b9f3160800000000000000
+      internalID: 7007490434795437870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_140
+      rect:
+        serializedVersion: 2
+        x: 4616
+        y: 118
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4a64f4f5f079470800000000000000
+      internalID: 8401200531909289146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_141
+      rect:
+        serializedVersion: 2
+        x: 4627
+        y: 85
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e03faa054061000800000000000000
+      internalID: 6197193999584777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_142
+      rect:
+        serializedVersion: 2
+        x: 4637
+        y: 94
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b2a3bf3be983ef0800000000000000
+      internalID: -128178093528831096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_143
+      rect:
+        serializedVersion: 2
+        x: 4662
+        y: 133
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d3d6283582fe4f0800000000000000
+      internalID: -797374269885694684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tran_144
+      rect:
+        serializedVersion: 2
+        x: 4669
+        y: 121
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0287e4f849b4ac3e0800000000000000
+      internalID: -2032729180372830176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tran_0: 5169724575546312084
+      tran_1: 7032308705801401432
+      tran_10: -1645898734352967090
+      tran_100: 4425939125259879679
+      tran_101: 7714505944965404208
+      tran_102: 1859804272799493312
+      tran_103: 1253926849901490065
+      tran_104: 6032072464193898339
+      tran_105: -2264160542673495498
+      tran_106: 384577717589771386
+      tran_107: -5225717438496314219
+      tran_108: -3522166460823021175
+      tran_109: -1576922655534625760
+      tran_11: -2720952931529850970
+      tran_110: -2870775451334516233
+      tran_111: -4783435953341608911
+      tran_112: -71992740774162986
+      tran_113: -5386437636782466137
+      tran_114: 561765788029588061
+      tran_115: -5992051716397042570
+      tran_116: 478022123910697857
+      tran_117: 1276562659447155530
+      tran_118: -7413770238364889284
+      tran_119: 7022690002263609617
+      tran_12: -3672563521314798959
+      tran_120: 9124131650042691452
+      tran_121: 1785985162599226745
+      tran_122: -5143412746774054315
+      tran_123: 8989077743859145740
+      tran_124: -5162813801662860863
+      tran_125: -7324246738719703694
+      tran_126: -5867742778279787871
+      tran_127: -2866694156256805113
+      tran_128: 936277384730080304
+      tran_129: -4391633847974031028
+      tran_13: -7734315554619668861
+      tran_130: -6010746516384327512
+      tran_131: -6965747526043874305
+      tran_132: -1324373724714331370
+      tran_133: -5846947001484661845
+      tran_134: 5299572711971055854
+      tran_135: -8677499428407225324
+      tran_136: -7081165490687512531
+      tran_137: 4537256981792146633
+      tran_138: -6185366182647279103
+      tran_139: 7007490434795437870
+      tran_14: -1577450073364402044
+      tran_140: 8401200531909289146
+      tran_141: 6197193999584777
+      tran_142: -128178093528831096
+      tran_143: -797374269885694684
+      tran_144: -2032729180372830176
+      tran_15: 7275553690447092357
+      tran_16: 1914748206679508651
+      tran_17: 5176118201972542570
+      tran_18: -4512406012568570147
+      tran_19: -7617562013610122044
+      tran_2: -5657792450702909079
+      tran_20: -6027002749194217048
+      tran_21: -1579157427503230010
+      tran_22: 5877586070059372386
+      tran_23: -7034485410399456929
+      tran_24: 6737907604612744254
+      tran_25: 6591509643319679956
+      tran_26: -4242853250012891048
+      tran_27: 6727919605087945650
+      tran_28: -43726916054228969
+      tran_29: -7648595832836442231
+      tran_3: -8016418115298449958
+      tran_30: 6928426626391845458
+      tran_31: -3201686001470109567
+      tran_32: -7727962609131562464
+      tran_33: -5132173297536886583
+      tran_34: -6241315029220277261
+      tran_35: -5369770719020009045
+      tran_36: -4339508202074958773
+      tran_37: 6881398908375043881
+      tran_38: 2947796855726220830
+      tran_39: 177386930278376343
+      tran_4: -8870396811772880345
+      tran_40: -2841973249371978017
+      tran_41: 6415507401448164924
+      tran_42: -2629475342117285842
+      tran_43: -5447648937602376378
+      tran_44: -7187409503944513542
+      tran_45: 7508662094496515286
+      tran_46: -3691828488537367435
+      tran_47: 5053353187442892166
+      tran_48: -7367760853140703875
+      tran_49: -6610370902807122028
+      tran_5: 6416004420843695682
+      tran_50: 8277251075244130054
+      tran_51: -302652302836694130
+      tran_52: -5249822995817847710
+      tran_53: 3682596188607142886
+      tran_54: -1451703749467487764
+      tran_55: 8821572578049411835
+      tran_56: 8186881510614783167
+      tran_57: -4057923384010360911
+      tran_58: -7735174546803995756
+      tran_59: -8141957300345072671
+      tran_6: -4404885875021778793
+      tran_60: -3731573320237657196
+      tran_61: -2068894834806528425
+      tran_62: -8404713991517896632
+      tran_63: -4463327744215956894
+      tran_64: 5180366275042494642
+      tran_65: -8334404380905396027
+      tran_66: 9085958648265652360
+      tran_67: 5069412102299696701
+      tran_68: -2234891149971357763
+      tran_69: -6686362617276911817
+      tran_7: -8254858573392631044
+      tran_70: 8845116632770903039
+      tran_71: -8068136240861465212
+      tran_72: 2398305006056489427
+      tran_73: 7845095310179861071
+      tran_74: -4145060257830552218
+      tran_75: 4155510911862122405
+      tran_76: -2800885470024302441
+      tran_77: 3370919679332187224
+      tran_78: 8062536740673478312
+      tran_79: -5883746464142828243
+      tran_8: -9155039502236527243
+      tran_80: -8337531860510248586
+      tran_81: -967224265972088335
+      tran_82: -4398750295068512773
+      tran_83: -4101191641186092648
+      tran_84: 8394262020664322757
+      tran_85: 5055239988468800838
+      tran_86: -3338961643634022426
+      tran_87: 343873337332245021
+      tran_88: 5062892304209187420
+      tran_89: 6106818093236268680
+      tran_9: -6599054871303749148
+      tran_90: 3943954662663496965
+      tran_91: 4622664562555526747
+      tran_92: -499861916644111804
+      tran_93: -5097414473144881600
+      tran_94: 6983977002957417026
+      tran_95: 7482731434582222434
+      tran_96: -6397418655328540813
+      tran_97: 5966370007004714163
+      tran_98: 9032983687028117036
+      tran_99: 1034901191884291831
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,415 @@
+fileFormatVersion: 2
+guid: 648fa3f245d2ad2438a1f0d3ee6ae32f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8295181576043589946
+    second: mob1 atk2 - 001_0
+  - first:
+      213: -4850280046788378483
+    second: mob1 atk2 - 001_1
+  - first:
+      213: 5072575491691024673
+    second: mob1 atk2 - 001_2
+  - first:
+      213: 256006934813557796
+    second: mob1 atk2 - 001_3
+  - first:
+      213: -6138697012805426930
+    second: mob1 atk2 - 001_4
+  - first:
+      213: -6340323079435751506
+    second: mob1 atk2 - 001_5
+  - first:
+      213: -5122865923078761013
+    second: mob1 atk2 - 001_6
+  - first:
+      213: -2568742352067954913
+    second: mob1 atk2 - 001_7
+  - first:
+      213: 2079395388027792794
+    second: mob1 atk2 - 001_8
+  - first:
+      213: -1925364739039857929
+    second: mob1 atk2 - 001_9
+  - first:
+      213: -6753243373629672818
+    second: mob1 atk2 - 001_10
+  - first:
+      213: -1378622451346326362
+    second: mob1 atk2 - 001_11
+  - first:
+      213: 5599661353364624070
+    second: mob1 atk2 - 001_12
+  - first:
+      213: 5800341171860046443
+    second: mob1 atk2 - 001_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 512
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mob1 atk2 - 001_0
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 52
+        width: 1163
+        height: 721
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5062413}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31717391b76e1370800000000000000
+      internalID: 8295181576043589946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mob1 atk2 - 001_1
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 56
+        width: 913
+        height: 766
+      alignment: 9
+      pivot: {x: 0.5, y: 0.47127938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80830ecef750bcb0800000000000000
+      internalID: -4850280046788378483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mob1 atk2 - 001_2
+      rect:
+        serializedVersion: 2
+        x: 2324
+        y: 63
+        width: 849
+        height: 794
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44584382}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1219896b888656640800000000000000
+      internalID: 5072575491691024673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mob1 atk2 - 001_3
+      rect:
+        serializedVersion: 2
+        x: 3222
+        y: 63
+        width: 946
+        height: 722
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4903047}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424499963f48d8300800000000000000
+      internalID: 256006934813557796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mob1 atk2 - 001_4
+      rect:
+        serializedVersion: 2
+        x: 4285
+        y: 63
+        width: 937
+        height: 708
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e012bff4797fecaa0800000000000000
+      internalID: -6138697012805426930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mob1 atk2 - 001_5
+      rect:
+        serializedVersion: 2
+        x: 5280
+        y: 63
+        width: 950
+        height: 718
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4930362}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf650170c5a208a0800000000000000
+      internalID: -6340323079435751506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mob1 atk2 - 001_6
+      rect:
+        serializedVersion: 2
+        x: 6367
+        y: 63
+        width: 971
+        height: 708
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5dfe6c59ce7e8b0800000000000000
+      internalID: -5122865923078761013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mob1 atk2 - 001_7
+      rect:
+        serializedVersion: 2
+        x: 7425
+        y: 63
+        width: 947
+        height: 708
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17fc79c07ef95cd0800000000000000
+      internalID: -2568742352067954913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mob1 atk2 - 001_8
+      rect:
+        serializedVersion: 2
+        x: 8453
+        y: 63
+        width: 1223
+        height: 708
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d6bfa961f7bdc10800000000000000
+      internalID: 2079395388027792794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mob1 atk2 - 001_10
+      rect:
+        serializedVersion: 2
+        x: 9774
+        y: 63
+        width: 1281
+        height: 723
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48962656}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82fa019ee8a742a0800000000000000
+      internalID: -6753243373629672818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c6fbc5d066eb3754dbb8558a833c8813
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mob1 atk2 - 001_0: 8295181576043589946
+      mob1 atk2 - 001_1: -4850280046788378483
+      mob1 atk2 - 001_10: -6753243373629672818
+      mob1 atk2 - 001_2: 5072575491691024673
+      mob1 atk2 - 001_3: 256006934813557796
+      mob1 atk2 - 001_4: -6138697012805426930
+      mob1 atk2 - 001_5: -6340323079435751506
+      mob1 atk2 - 001_6: -5122865923078761013
+      mob1 atk2 - 001_7: -2568742352067954913
+      mob1 atk2 - 001_8: 2079395388027792794
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

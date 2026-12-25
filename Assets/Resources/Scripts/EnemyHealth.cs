@@ -3,7 +3,7 @@ using System.Collections;
 using UnityEngine;
 
 // Máu của enemy tính bằng số đòn: trúng đủ maxHits thì chết.
-// Mỗi lần trúng chạy anim Hurt rồi về Idle. Lần trúng cuối: tắt va chạm, chạy Hurt xong thì tắt object.
+// Mỗi lần trúng chạy anim Hurt rồi về Idle. Lần trúng cuối: tắt va chạm, chạy Death (hoặc Hurt nếu không có) xong thì tắt object.
 [RequireComponent(typeof(Animator))]
 public class EnemyHealth : MonoBehaviour
 {
@@ -12,6 +12,10 @@ public class EnemyHealth : MonoBehaviour
     [SerializeField] private string hurtState = "Enemy_Hurt";
     [Tooltip("Thời gian giữ anim Hurt trước khi về Idle (hoặc biến mất nếu chết). Enemy_Hurt: 2 sprite, mỗi sprite giữ 2 frame ở 12 fps.")]
     [SerializeField] private float hurtDuration = 4f / 12f;
+    [Tooltip("State chạy ở đòn cuối. Bỏ trống thì chạy Hurt rồi biến mất.")]
+    [SerializeField] private string deathState = "";
+    [Tooltip("Thời gian giữ anim Death trước khi biến mất.")]
+    [SerializeField] private float deathDuration = 1f;
 
     [Header("Phần thưởng khi chết")]
     [Tooltip("Vàng và EXP mỗi loại random riêng trong khoảng [min, max], tính cả hai đầu.")]
@@ -19,6 +23,10 @@ public class EnemyHealth : MonoBehaviour
     [SerializeField] private int maxReward = 1000;
 
     public bool IsDead => hits >= maxHits;
+    // Số đòn đã trúng; AI (TargetDetected2D) dùng để biết vừa bị đánh, kể cả từ sau lưng.
+    public int Hits => hits;
+    // Đang trong thời gian Hurt (hurtDuration sau đòn trúng gần nhất); behavior tree (IsHurt2D, TakeDamage2D) đứng yên chờ hết.
+    public bool IsHurt => hurtRoutine != null;
     public event Action<EnemyHealth> Died;
 
     private Animator animator;
@@ -35,7 +43,9 @@ public class EnemyHealth : MonoBehaviour
         if (IsDead)
             return;
         hits++;
-        animator.Play(hurtState, 0, 0f);
+        GameAudio.PlayDetached(hurtState);
+        bool playDeath = IsDead && !string.IsNullOrEmpty(deathState);
+        animator.Play(playDeath ? deathState : hurtState, 0, 0f);
         if (hurtRoutine != null)
             StopCoroutine(hurtRoutine);
 
@@ -49,7 +59,7 @@ public class EnemyHealth : MonoBehaviour
             GiveReward();
             Died?.Invoke(this);
         }
-        hurtRoutine = StartCoroutine(AfterHurt());
+        hurtRoutine = StartCoroutine(AfterHurt(playDeath ? deathDuration : hurtDuration));
     }
 
     // Cộng vàng và EXP vào HUD (HUD đang giữ số coin / exp của người chơi).
@@ -64,9 +74,9 @@ public class EnemyHealth : MonoBehaviour
         hud.SetExp(hud.exp + xp);
     }
 
-    private IEnumerator AfterHurt()
+    private IEnumerator AfterHurt(float duration)
     {
-        yield return new WaitForSeconds(hurtDuration);
+        yield return new WaitForSeconds(duration);
         hurtRoutine = null;
         if (IsDead)
             gameObject.SetActive(false);

@@ -31,7 +31,9 @@ public abstract class SlotUI : MonoBehaviour, ISelectHandler, ISubmitHandler, IP
 
     public virtual void Refresh()
     {
-        selectable.interactable = CanSelect;
+        // Chưa Awake (menu chưa mở lần nào): bỏ qua, Awake sẽ gọi lại Refresh.
+        if (selectable != null)
+            selectable.interactable = CanSelect;
     }
 
     public void Select()

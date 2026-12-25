@@ -3,7 +3,7 @@
 # Không cần mở Unity. Chạy từ bất kỳ đâu: bash .claude/init.sh
 set -e
 
-UNITY_DIR="D:/Unity/6000.5.0f1/Editor/Data"
+UNITY_DIR="D:/Unity/6000.5.3f1/Editor/Data"
 DOTNET="$UNITY_DIR/DotNetSdk/dotnet.exe"
 CSC="$UNITY_DIR/DotNetSdk/sdk/8.0.318/Roslyn/bincore/csc.dll"
 PROJECT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
@@ -39,6 +39,8 @@ DEFINES=$(grep -o '<DefineConstants>[^<]*' Assembly-CSharp-Editor.csproj | head 
   cat "$OUT_DIR/refs.txt"
   echo "\"Assets/InputSystem_Actions.cs\""
   find Assets/Resources/Scripts -name '*.cs' | sed 's/.*/"&"/'
+  # Smart Lighting 2D (FunkyCode) không có asmdef nên nằm chung Assembly-CSharp; builder đèn dùng tới nó.
+  find Assets/FunkyCode -name '*.cs' | sed 's/.*/"&"/'
 } > "$RSP"
 
 echo "=== Biên dịch Assets/Resources/Scripts ==="

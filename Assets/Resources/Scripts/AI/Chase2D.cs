@@ -36,6 +36,13 @@ public class Chase2D : Action
             return TaskStatus.Success;
         }
 
+        // Mép vực phía trước: đứng chờ ở mép (vẫn quay mặt theo Target), không nhảy xuống theo.
+        if (!Facing2D.GroundAhead(transform, dx))
+        {
+            Facing2D.MoveX(transform, m_Rigidbody, 0f, 0f);
+            return TaskStatus.Running;
+        }
+
         Facing2D.MoveX(transform, m_Rigidbody, Mathf.Sign(dx), m_Speed.Value);
         return TaskStatus.Running;
     }

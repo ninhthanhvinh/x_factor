@@ -80,6 +80,27 @@ Tất cả nằm trong `Assets/Resources/`.
   - Phần này do Claude tự thiết kế vì ảnh mẫu không nói rõ.
 - **Màu nhãn:** `#19FEFE`, theo cách user tô màu trong `SkillDetailUI`.
 - **Đóng/mở menu:** muốn vào game với menu đóng thì giữ object `UI` bật và bỏ chọn `startOpen`, hoặc tắt `Content`. Không tắt object `UI`, vì `TabMenuUI` cần chạy để nhận nút Menu.
+- **Enemy (Big mouse, 2026-12-16):**
+  - Nguồn sprite: Google Sheet `1XCQQEHLA528Og0P7tj_U2OE27sl6FuYUts_kZaRSziU`, tab `Big mouse`, cột SPRITE; nhịp frame theo cột note.
+  - Take Damage dùng lại `Enemy_Hurt` (sprite trong sheet trùng `hurt.png`), không tạo clip riêng.
+  - Attack 1 / Attack 2 chọn ngẫu nhiên 50/50 (`RandomSelector`), dùng chung vùng đánh `EnemyAttack` và `AttackCooldown`.
+  - Trong cây hành vi, Take Damage là nhánh ưu tiên cao nhất, cắt ngang mọi nhánh khác.
+  - Attack 3 (2026-12-24): đứng im bắn đạn cầu vồng, tầm hai phía, đường bay bị chắn thì không bắn (user chốt). Thay cho ý "lunge" trong sheet. Hình đang tạm; có sprite thật thì sửa `Attack3Frames` trong `EnemyAnimatorBuilder`.
+- **Ánh sáng nhân vật Scene02 (2026-12-23):** đèn từ phía trong hắt ra, nhân vật ngược sáng, không đổ bóng lên tường (`CharacterLit` 0.35). Cập nhật package `Assets/FunkyCode` thì phải làm lại 2 chỗ sửa có ghi chú `Sample_2D` (`LightColliderTransform.cs`, `SpriteTransform.cs`).
+- **Ảnh mẫu UI trên Drive:** thiết kế theo 1920×1080, vào game nhân đôi cả kích cỡ lẫn cỡ chữ (user chốt). Note cỡ chữ nằm trong comment của file trên Drive, mở trang xem file là đọc được, không cần đăng nhập.
+- **Đang bật Scene01 (2026-12-25).** Muốn quay lại Scene02: tắt `Scene01`, bật `Scene02`, `Lighting Manager 2D`, `SmallEnemy`; `CM Player Camera` > Confiner trỏ về `Scene02/CameraBounds`; bật lại `LightCollider2D` trên `player`; dời `NPCs` xuống sàn y = -7.9. Không để `LightCollider2D` nào bật khi dùng Scene01 (kể cả trên 2 Enemy): Smart Lighting tự sinh `Lighting Manager 2D` và che đen nền.
+- **`Assets/Resources` chỉ chứa thứ game cần** (user chốt 2026-12-25), vì Unity đóng gói cả thư mục này. File gốc, ảnh mẫu, hình chưa dùng để ở `Assets/Art` hoặc ngoài dự án.
+- **Thoại NPC (2026-12-25):** có NPC thật thì gắn `NpcTalk` lên (gốc ở chân) hoặc thả hình vào `NPCs/NPC_…`; câu thoại sửa ở ô `Lines`. NPC đặt ở root `NPCs`, không đặt trong `Scene02` vì dựng lại map sẽ xóa. Còn chờ bên thiết kế: font và cỡ chữ đúng (comment trong video: "font chữ trong demo e đang để nhầm"; đang dùng Cascadia Code 52), lời thoại của Thợ chế vũ khí (đang để câu tạm), hình nút A.
+- **Popup nhặt vật phẩm (2026-12-24):** bên thiết kế báo icon "sẽ có vfx update sau" (comment trên Drive); đang thử hiệu ứng `ItemRevealFX` (bật/tắt bằng ô `Play Reveal` của `ItemPickupPopup`), chờ user chốt; hình lấy từ `Phong Design`, gán ở Inspector của `UI/ItemPopup`. Bố cục theo ảnh mẫu `UI UX-08.png`, hình ở `Sprites/UI/PICKUP`; cảnh phía sau mờ bằng `BackdropBlur` (ảnh chụp đứng yên, chỉ dùng khi game dừng). Tiêu đề "VẬT PHẨM NHIỆM VỤ" là chữ nằm sẵn trong hình nên hiện cho mọi món; mô tả kĩ năng dài hơn khung (hiện chưa nhặt được kĩ năng).
+- **SmallEnemy (2026-12-24):**
+  - Nguồn sprite: cùng Google Sheet, tab small mouse, cột SPRITE; nhịp frame theo cột note, pivot theo video cột FINAL.
+  - Cùng cây hành vi với Enemy, Attack / Attack 2 ngẫu nhiên 50/50; đòn cuối chạy `SmallEnemy_Death` rồi biến mất.
+  - Attack 2 diễn tại chỗ, không nhảy tới như video.
+  - Chưa có hình idle và hurt. Có hình hurt thì tạo clip, gán vào state `SmallEnemy_Hurt` (đang dùng tạm clip Idle).
+
+- **Âm thanh (2026-12-24):**
+  - Tên file trong `Resources/Audio` = tên state Animator; thay âm thanh thì thay file cùng tên. State đi/đánh của enemy có file là tự phát; sự kiện mới của Player hoặc UI phải thêm lời gọi `GameAudio.Play`.
+  - Chưa có file: đạn Attack 3 của Enemy lớn (`Enemy_Attack_3`, `Enemy_Projectile_Hit`, code đã nối sẵn); Player chạy, đáp đất, trúng đòn, chết; Enemy lớn đi; tiếng chết riêng của enemy; toàn bộ UI, nhặt đồ; nhạc nền, môi trường (`Music`, `AmbientVolume` chưa điều khiển gì).
 
 ## Test đang lỗi
 

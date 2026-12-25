@@ -2,13 +2,13 @@ using System;
 using UnityEngine;
 
 // Giá trị cài đặt đang áp dụng, lưu bằng PlayerPrefs.
-// Project chưa có AudioMixer: Master gán thẳng vào AudioListener.volume, các giá trị còn lại
-// được lưu và báo qua event Changed để hệ thống âm thanh sau này đọc.
+// Project chưa có AudioMixer: Master gán thẳng vào AudioListener.volume, Sfx do GameAudio và EnemyAnimation đọc.
+// Music và AmbientVolume được lưu và báo qua event Changed, chờ có nhạc nền và âm thanh môi trường.
 public static class GameSettings
 {
     public const int DefaultMasterVolume = 60;
     public const bool DefaultMusic = true;
-    public const bool DefaultSfx = false;
+    public const bool DefaultSfx = true;
     public const int DefaultAmbientVolume = 100;
 
     public static int MasterVolume { get; private set; } = DefaultMasterVolume;   // 0-100
